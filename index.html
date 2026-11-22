@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Learning Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>English Learning Quiz</h1>
+        <div id="progress">Loading questions...</div>
+    </header>
+
+    <main class="main-container">
+
+        <!-- LEFT: QUESTION AREA -->
+        <section class="question-panel">
+            <div class="panel-heading">
+                <h2>Choose the Correct Answer</h2>
+                <span id="question-number"></span>
+            </div>
+
+            <div id="question-text" class="question-text">
+                Loading...
+            </div>
+
+            <div id="choices-container" class="choices-container"></div>
+
+            <div class="button-container">
+                <button id="check-btn" class="check-btn">
+                    Check Answer
+                </button>
+
+                <button id="next-btn" class="next-btn">
+                    Next Question →
+                </button>
+            </div>
+
+            <div id="selection-message"></div>
+        </section>
+
+        <!-- RIGHT: ANSWER AND EXPLANATION AREA -->
+        <section class="explanation-panel">
+            <h2>Answer & Explanation</h2>
+
+            <div id="result-container">
+                <p class="placeholder">
+                    Select an answer and click "Check Answer"
+                    to see the correct answer and explanation.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SHOW ALL QUESTIONS -->
+    <section class="all-questions-section">
+        <button id="show-all-btn" class="show-all-btn">
+            Show All Questions
+        </button>
+
+        <div id="all-questions-container" class="all-questions-container hidden">
+            <h2>Question List (First 10 Questions)</h2>
+            <div id="question-list"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
