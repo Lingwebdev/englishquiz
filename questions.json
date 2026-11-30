@@ -2,758 +2,497 @@
   "questions": [
     {
       "id": 1,
-      "question": "She usually takes a walk for half _____ hour after supper.",
+      "question": "The doctors worked for ten hours, _____ nobody took a break.",
       "question_translation": {
-        "full": "她通常晚饭后散步半小时。",
+        "full": "医生们工作了十个小时，但是没有人休息。",
         "items": [
           {
-            "english": "usually",
-            "chinese": "通常；经常"
+            "english": "work for ten hours",
+            "chinese": "工作十个小时"
           },
           {
-            "english": "take a walk",
-            "chinese": "散步"
-          },
-          {
-            "english": "half an hour",
-            "chinese": "半小时"
-          },
-          {
-            "english": "after supper",
-            "chinese": "晚饭后"
+            "english": "take a break",
+            "chinese": "休息"
           }
         ]
       },
       "choices": [
         {
           "id": "A",
-          "text": "an",
-          "translation": "一个（用于元音音素开头的单数可数名词前）",
-          "is_correct": true
+          "text": "so",
+          "translation": "所以",
+          "is_correct": false
         },
         {
           "id": "B",
-          "text": "a",
-          "translation": "一个（用于辅音音素开头的单数可数名词前）",
+          "text": "for",
+          "translation": "因为",
           "is_correct": false
         },
         {
           "id": "C",
-          "text": "the",
-          "translation": "这／那（定冠词）",
-          "is_correct": false
+          "text": "but",
+          "translation": "但是",
+          "is_correct": true
         },
         {
           "id": "D",
-          "text": "/",
-          "translation": "零冠词；不使用冠词",
+          "text": "or",
+          "translation": "或者",
           "is_correct": false
         }
       ],
-      "correct_answer": "A",
-      "complete_sentence": "She usually takes a walk for half an hour after supper.",
-      "complete_translation": "她通常晚饭后散步半小时。",
-      "explanation": "考查不定冠词。固定表达 half an hour 意为“半小时”。hour 的 h 不发音，读音以元音音素开头，因此用 an。"
+      "correct_answer": "C",
+      "complete_sentence": "The doctors worked for ten hours, but nobody took a break.",
+      "complete_translation": "医生们工作了十个小时，但是没有人休息。",
+      "explanation": "but 表示转折，前后句意为“工作了十个小时，但是没有人休息”，符合逻辑。"
     },
     {
       "id": 2,
-      "question": "—Does your father go to work by _____ car every day?\n—No, he sometimes takes a bus.",
+      "question": "I like playing football _____ he likes playing basketball.",
       "question_translation": {
-        "full": "——你爸爸每天开车去上班吗？——不，他有时乘公共汽车。",
-        "items": [
-          {
-            "english": "go to work",
-            "chinese": "去上班"
-          },
-          {
-            "english": "by car",
-            "chinese": "乘汽车；开车（表示交通方式）"
-          },
-          {
-            "english": "every day",
-            "chinese": "每天"
-          },
-          {
-            "english": "take a bus",
-            "chinese": "乘公共汽车"
-          },
-          {
-            "english": "sometimes",
-            "chinese": "有时"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "a",
-          "translation": "一个；一辆",
-          "is_correct": false
-        },
-        {
-          "id": "B",
-          "text": "the",
-          "translation": "这／那（定冠词）",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "/",
-          "translation": "零冠词；不使用冠词",
-          "is_correct": true
-        },
-        {
-          "id": "D",
-          "text": "an",
-          "translation": "一个（用于元音音素开头的单数可数名词前）",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "C",
-      "complete_sentence": "Does your father go to work by car every day? No, he sometimes takes a bus.",
-      "complete_translation": "——你爸爸每天开车去上班吗？——不，他有时乘公共汽车。",
-      "explanation": "考查零冠词。表示交通方式时，常用“by + 交通工具”结构，中间不加冠词，如 by car、by bus、by train。"
-    },
-    {
-      "id": 3,
-      "question": "Mary left _____ message for me, saying she was in _____ trouble.",
-      "question_translation": {
-        "full": "玛丽给我留了一条消息，说她遇到了麻烦。",
-        "items": [
-          {
-            "english": "leave a message",
-            "chinese": "留口信；留消息"
-          },
-          {
-            "english": "for me",
-            "chinese": "给我"
-          },
-          {
-            "english": "saying",
-            "chinese": "说；表示（此处为现在分词作伴随状语）"
-          },
-          {
-            "english": "be in trouble",
-            "chinese": "处于困境；遇到麻烦"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "a; the",
-          "translation": "一条；这／那（第二空用定冠词）",
-          "is_correct": false
-        },
-        {
-          "id": "B",
-          "text": "a; /",
-          "translation": "一条；第二空不使用冠词",
-          "is_correct": true
-        },
-        {
-          "id": "C",
-          "text": "/; /",
-          "translation": "两空均不使用冠词",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "the; a",
-          "translation": "这条；一个",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "B",
-      "complete_sentence": "Mary left a message for me, saying she was in trouble.",
-      "complete_translation": "玛丽给我留了一条消息，说她遇到了麻烦。",
-      "explanation": "第一空考查不定冠词：message 是可数名词单数，表示“一条消息”，前面用 a。第二空考查固定短语 in trouble，意为“处于困境”，其中 trouble 通常作不可数名词，不加冠词。"
-    },
-    {
-      "id": 4,
-      "question": "France is _____ European country, and I visited _____ country three years ago.",
-      "question_translation": {
-        "full": "法国是一个欧洲国家，我三年前参观过这个国家。",
-        "items": [
-          {
-            "english": "European country",
-            "chinese": "欧洲国家"
-          },
-          {
-            "english": "visit",
-            "chinese": "参观；访问"
-          },
-          {
-            "english": "three years ago",
-            "chinese": "三年前"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "an; the",
-          "translation": "一个；这个",
-          "is_correct": false
-        },
-        {
-          "id": "B",
-          "text": "a; the",
-          "translation": "一个；这个",
-          "is_correct": true
-        },
-        {
-          "id": "C",
-          "text": "an; a",
-          "translation": "一个；一个",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "the; the",
-          "translation": "这个；这个",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "B",
-      "complete_sentence": "France is a European country, and I visited the country three years ago.",
-      "complete_translation": "法国是一个欧洲国家，我三年前参观过这个国家。",
-      "explanation": "第一空用 a。European 虽然以元音字母 e 开头，但其发音以辅音音素 /j/ 开头。第二空用 the，特指前面提到的 France，即上文出现过的那个国家。"
-    },
-    {
-      "id": 5,
-      "question": "It is believed that taking the panda-themed tourist train to Zunyi is _____ enjoyable experience.",
-      "question_translation": {
-        "full": "人们认为，乘坐熊猫主题旅游列车前往遵义是一种令人愉快的体验。",
-        "items": [
-          {
-            "english": "It is believed that ...",
-            "chinese": "人们认为……；据信……"
-          },
-          {
-            "english": "panda-themed",
-            "chinese": "熊猫主题的"
-          },
-          {
-            "english": "tourist train",
-            "chinese": "旅游列车"
-          },
-          {
-            "english": "take a train to ...",
-            "chinese": "乘火车去……"
-          },
-          {
-            "english": "enjoyable experience",
-            "chinese": "令人愉快的体验"
-          },
-          {
-            "english": "experience",
-            "chinese": "经历；体验（此处为可数名词）"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "the",
-          "translation": "这／那（定冠词）",
-          "is_correct": false
-        },
-        {
-          "id": "B",
-          "text": "an",
-          "translation": "一个（用于元音音素开头的单数可数名词前）",
-          "is_correct": true
-        },
-        {
-          "id": "C",
-          "text": "a",
-          "translation": "一个（用于辅音音素开头的单数可数名词前）",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "/",
-          "translation": "零冠词；不使用冠词",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "B",
-      "complete_sentence": "It is believed that taking the panda-themed tourist train to Zunyi is an enjoyable experience.",
-      "complete_translation": "人们认为，乘坐熊猫主题旅游列车前往遵义是一种令人愉快的体验。",
-      "explanation": "考查不定冠词。experience 在此处表示“一次经历／一种体验”，是可数名词单数。enjoyable 以元音音素开头，因此前面用 an。"
-    },
-    {
-      "id": 6,
-      "question": "—Can you play _____ piano?\n—Sure. It's a piece of cake for me.",
-      "question_translation": {
-        "full": "——你会弹钢琴吗？——当然。对我来说小菜一碟。",
-        "items": [
-          {
-            "english": "play the piano",
-            "chinese": "弹钢琴"
-          },
-          {
-            "english": "Sure.",
-            "chinese": "当然；可以"
-          },
-          {
-            "english": "a piece of cake",
-            "chinese": "小菜一碟；轻而易举的事"
-          },
-          {
-            "english": "for me",
-            "chinese": "对我来说"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "a",
-          "translation": "一个",
-          "is_correct": false
-        },
-        {
-          "id": "B",
-          "text": "an",
-          "translation": "一个",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "the",
-          "translation": "定冠词；用于某些乐器名称前",
-          "is_correct": true
-        },
-        {
-          "id": "D",
-          "text": "/",
-          "translation": "零冠词；不使用冠词",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "C",
-      "complete_sentence": "Can you play the piano? Sure. It's a piece of cake for me.",
-      "complete_translation": "——你会弹钢琴吗？——当然。对我来说小菜一碟。",
-      "explanation": "考查固定用法。表示演奏某种乐器时，乐器名称前通常加 the，如 play the piano（弹钢琴）、play the violin（拉小提琴）。"
-    },
-    {
-      "id": 7,
-      "question": "_____ coat I bought yesterday is blue.",
-      "question_translation": {
-        "full": "我昨天买的那件外套是蓝色的。",
-        "items": [
-          {
-            "english": "coat",
-            "chinese": "外套；大衣"
-          },
-          {
-            "english": "buy",
-            "chinese": "买"
-          },
-          {
-            "english": "yesterday",
-            "chinese": "昨天"
-          },
-          {
-            "english": "be blue",
-            "chinese": "是蓝色的"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "The",
-          "translation": "这件／那件（定冠词）",
-          "is_correct": true
-        },
-        {
-          "id": "B",
-          "text": "A",
-          "translation": "一件（不定冠词）",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "An",
-          "translation": "一件（用于元音音素开头的名词前）",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "/",
-          "translation": "零冠词；不使用冠词",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "A",
-      "complete_sentence": "The coat I bought yesterday is blue.",
-      "complete_translation": "我昨天买的那件外套是蓝色的。",
-      "explanation": "考查定冠词 the 的特指用法。后面的 I bought yesterday（我昨天买的）限定了 coat 的范围，表示特定的那件外套，因此用 the。"
-    },
-    {
-      "id": 8,
-      "question": "—Do you play _____ football in your free time?\n—No, I like music. I often play _____ violin.",
-      "question_translation": {
-        "full": "——你空闲时间踢足球吗？——不，我喜欢音乐。我经常拉小提琴。",
+        "full": "我喜欢踢足球，而他喜欢打篮球。",
         "items": [
           {
             "english": "play football",
             "chinese": "踢足球"
           },
           {
-            "english": "in your free time",
-            "chinese": "在你的空闲时间"
-          },
-          {
-            "english": "like music",
-            "chinese": "喜欢音乐"
-          },
-          {
-            "english": "play the violin",
-            "chinese": "拉小提琴"
-          },
-          {
-            "english": "often",
-            "chinese": "经常"
+            "english": "play basketball",
+            "chinese": "打篮球"
           }
         ]
       },
       "choices": [
         {
           "id": "A",
-          "text": "/; the",
-          "translation": "第一空不使用冠词；第二空用 the",
-          "is_correct": true
-        },
-        {
-          "id": "B",
-          "text": "/; /",
-          "translation": "两空均不使用冠词",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "the; the",
-          "translation": "两空均用 the",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "the; /",
-          "translation": "第一空用 the；第二空不使用冠词",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "A",
-      "complete_sentence": "Do you play football in your free time? No, I like music. I often play the violin.",
-      "complete_translation": "——你空闲时间踢足球吗？——不，我喜欢音乐。我经常拉小提琴。",
-      "explanation": "考查球类运动和乐器的冠词用法。表示进行球类运动时，球类名称前不加冠词，如 play football；表示演奏乐器时，乐器名称前通常加 the，如 play the violin。"
-    },
-    {
-      "id": 9,
-      "question": "Frank was such a funny person that everyone had _____ good time at his party.",
-      "question_translation": {
-        "full": "弗兰克是一个如此有趣的人，以至于每个人在他的聚会上都玩得很开心。",
-        "items": [
-          {
-            "english": "such ... that ...",
-            "chinese": "如此……以至于……"
-          },
-          {
-            "english": "funny",
-            "chinese": "有趣的；滑稽的"
-          },
-          {
-            "english": "person",
-            "chinese": "人"
-          },
-          {
-            "english": "have a good time",
-            "chinese": "玩得开心；过得愉快"
-          },
-          {
-            "english": "at his party",
-            "chinese": "在他的聚会上"
-          },
-          {
-            "english": "everyone",
-            "chinese": "每个人"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "/",
-          "translation": "零冠词；不使用冠词",
+          "text": "when",
+          "translation": "当",
           "is_correct": false
         },
         {
           "id": "B",
-          "text": "an",
-          "translation": "一个（用于元音音素开头的单数可数名词前）",
+          "text": "because",
+          "translation": "因为",
           "is_correct": false
         },
         {
           "id": "C",
-          "text": "the",
-          "translation": "这／那（定冠词）",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "a",
-          "translation": "一个（固定短语中使用）",
-          "is_correct": true
-        }
-      ],
-      "correct_answer": "D",
-      "complete_sentence": "Frank was such a funny person that everyone had a good time at his party.",
-      "complete_translation": "弗兰克是一个如此有趣的人，以至于每个人在他的聚会上都玩得很开心。",
-      "explanation": "考查固定短语 have a good time，意为“玩得开心；过得愉快”，其中必须使用不定冠词 a。"
-    },
-    {
-      "id": 10,
-      "question": "Can you lend me _____ pen so that I can finish _____ test?",
-      "question_translation": {
-        "full": "你能借给我一支钢笔，以便我完成这次考试吗？",
-        "items": [
-          {
-            "english": "lend sb. sth.",
-            "chinese": "把某物借给某人"
-          },
-          {
-            "english": "a pen",
-            "chinese": "一支钢笔"
-          },
-          {
-            "english": "so that",
-            "chinese": "以便；为了"
-          },
-          {
-            "english": "finish",
-            "chinese": "完成"
-          },
-          {
-            "english": "the test",
-            "chinese": "这次考试；特指的考试"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "a; the",
-          "translation": "一支；这次（特指）",
-          "is_correct": true
-        },
-        {
-          "id": "B",
-          "text": "the; the",
-          "translation": "这支；这次",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "a; an",
-          "translation": "一支；一个",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "the; a",
-          "translation": "这支；一次",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "A",
-      "complete_sentence": "Can you lend me a pen so that I can finish the test?",
-      "complete_translation": "你能借给我一支钢笔，以便我完成这次考试吗？",
-      "explanation": "第一空用 a，表示借给我任意一支钢笔，pen 是以辅音音素开头的可数名词单数。第二空用 the，表示说话双方都知道或语境中特指的那次考试。"
-    },
-    {
-      "id": 11,
-      "question": "If you're short of money, you can go there by _____ train.",
-      "question_translation": {
-        "full": "如果你手头缺钱，你可以乘火车去那里。",
-        "items": [
-          {
-            "english": "be short of",
-            "chinese": "缺少；短缺"
-          },
-          {
-            "english": "money",
-            "chinese": "钱"
-          },
-          {
-            "english": "go there",
-            "chinese": "去那里"
-          },
-          {
-            "english": "by train",
-            "chinese": "乘火车"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "/",
-          "translation": "零冠词；不使用冠词",
-          "is_correct": true
-        },
-        {
-          "id": "B",
-          "text": "an",
-          "translation": "一列／一个（用于元音音素开头的名词前）",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "a",
-          "translation": "一列／一个",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "the",
-          "translation": "这列／那列（定冠词）",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "A",
-      "complete_sentence": "If you're short of money, you can go there by train.",
-      "complete_translation": "如果你手头缺钱，你可以乘火车去那里。",
-      "explanation": "考查交通方式的表达。表示乘坐某种交通工具时，常用 by + 交通工具，名词前不加冠词，如 by train、by bus、by plane。"
-    },
-    {
-      "id": 12,
-      "question": "Judging from _____ number of the cars outside the department store, there must be _____ large number of people in the store.",
-      "question_translation": {
-        "full": "从百货商店外面的汽车数量来看，商店里一定有很多人。",
-        "items": [
-          {
-            "english": "judging from",
-            "chinese": "根据……判断；从……来看"
-          },
-          {
-            "english": "the number of",
-            "chinese": "……的数量"
-          },
-          {
-            "english": "car",
-            "chinese": "汽车"
-          },
-          {
-            "english": "department store",
-            "chinese": "百货商店"
-          },
-          {
-            "english": "there must be",
-            "chinese": "一定有；肯定有"
-          },
-          {
-            "english": "a large number of",
-            "chinese": "许多；大量的（修饰可数名词复数）"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "a; the",
-          "translation": "一个；这／那",
-          "is_correct": false
-        },
-        {
-          "id": "B",
-          "text": "an; the",
-          "translation": "一个；这／那",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "the; the",
-          "translation": "……的数量；这／那",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "the; a",
-          "translation": "……的数量；许多（固定短语）",
-          "is_correct": true
-        }
-      ],
-      "correct_answer": "D",
-      "complete_sentence": "Judging from the number of the cars outside the department store, there must be a large number of people in the store.",
-      "complete_translation": "从百货商店外面的汽车数量来看，商店里一定有很多人。",
-      "explanation": "第一空考查 the number of，意为“……的数量”，是固定搭配。第二空考查 a large number of，意为“许多；大量的”，后接可数名词复数 people。注意：the number of 强调数量；a number of 表示许多。"
-    },
-    {
-      "id": 13,
-      "question": "We have three meals _____ day, and we usually have _____ breakfast at 8:00 every morning.",
-      "question_translation": {
-        "full": "我们每天吃三顿饭，而且通常每天早上八点吃早饭。",
-        "items": [
-          {
-            "english": "three meals",
-            "chinese": "三顿饭"
-          },
-          {
-            "english": "a day",
-            "chinese": "每天；一天"
-          },
-          {
-            "english": "usually",
-            "chinese": "通常"
-          },
-          {
-            "english": "have breakfast",
-            "chinese": "吃早饭"
-          },
-          {
-            "english": "at 8:00",
-            "chinese": "在八点"
-          },
-          {
-            "english": "every morning",
-            "chinese": "每天早上"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "a; the",
-          "translation": "每天；这顿（定冠词）",
-          "is_correct": false
-        },
-        {
-          "id": "B",
-          "text": "a; a",
-          "translation": "每天；一顿",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "a; /",
-          "translation": "每天；第二空不使用冠词",
+          "text": "while",
+          "translation": "而；然而",
           "is_correct": true
         },
         {
           "id": "D",
-          "text": "/; the",
-          "translation": "第一空不使用冠词；这顿",
+          "text": "as",
+          "translation": "如；像",
           "is_correct": false
         }
       ],
       "correct_answer": "C",
-      "complete_sentence": "We have three meals a day, and we usually have breakfast at 8:00 every morning.",
-      "complete_translation": "我们每天吃三顿饭，而且通常每天早上八点吃早饭。",
-      "explanation": "第一空用 a，表示频率，a day 意为“每天／一天”。第二空用零冠词。表示一日三餐的 breakfast、lunch、dinner 前通常不加冠词，但如果有形容词修饰或特指某一顿饭，则可能使用冠词。"
+      "complete_sentence": "I like playing football while he likes playing basketball.",
+      "complete_translation": "我喜欢踢足球，而他喜欢打篮球。",
+      "explanation": "while 在此表示两种情况的对比，意为“而；然而”。"
+    },
+    {
+      "id": 3,
+      "question": "Smoking is harmful, _____ to smokers, _____ to non-smokers.",
+      "question_translation": {
+        "full": "吸烟不仅对吸烟者有害，而且对不吸烟者也有害。",
+        "items": [
+          {
+            "english": "smoking",
+            "chinese": "吸烟"
+          },
+          {
+            "english": "harmful",
+            "chinese": "有害的"
+          },
+          {
+            "english": "smokers",
+            "chinese": "吸烟者"
+          },
+          {
+            "english": "non-smokers",
+            "chinese": "不吸烟者"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "not; but",
+          "translation": "不是；而是",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "both; and",
+          "translation": "两者都",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "not only; but also",
+          "translation": "不仅；而且",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "neither; nor",
+          "translation": "既不；也不",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "Smoking is harmful, not only; but also to smokers, not only; but also to non-smokers.",
+      "complete_translation": "吸烟不仅对吸烟者有害，而且对不吸烟者也有害。",
+      "explanation": "考查 not only...but also...，意为“不仅……而且……”，连接两个并列成分。"
+    },
+    {
+      "id": 4,
+      "question": "It is _____ too cold _____ too hot in Kunming.",
+      "question_translation": {
+        "full": "昆明不是太冷就是太热。",
+        "items": [
+          {
+            "english": "too cold",
+            "chinese": "太冷"
+          },
+          {
+            "english": "too hot",
+            "chinese": "太热"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "neither; or",
+          "translation": "既不；也不",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "neither; nor",
+          "translation": "既不；也不",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "both; and",
+          "translation": "两者都",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "either; or",
+          "translation": "或者；要么",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "It is either; or too cold either; or too hot in Kunming.",
+      "complete_translation": "昆明不是太冷就是太热。",
+      "explanation": "either...or... 表示“要么……要么……”。句意表达两种可能情况。"
+    },
+    {
+      "id": 5,
+      "question": "Hurry up, _____ you will miss the early train.",
+      "question_translation": {
+        "full": "快点，否则你会错过早班火车。",
+        "items": [
+          {
+            "english": "hurry up",
+            "chinese": "快点"
+          },
+          {
+            "english": "miss the early train",
+            "chinese": "错过早班火车"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "or",
+          "translation": "否则",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "and",
+          "translation": "并且",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "if",
+          "translation": "如果",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "unless",
+          "translation": "除非",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Hurry up, or you will miss the early train.",
+      "complete_translation": "快点，否则你会错过早班火车。",
+      "explanation": "祈使句 + or + 陈述句，表示“快点，否则……”，or 表示否则。"
+    },
+    {
+      "id": 6,
+      "question": "Follow the safety instructions, _____ you may get hurt.",
+      "question_translation": {
+        "full": "遵守安全说明，否则你可能会受伤。",
+        "items": [
+          {
+            "english": "follow",
+            "chinese": "遵守"
+          },
+          {
+            "english": "safety instructions",
+            "chinese": "安全说明"
+          },
+          {
+            "english": "get hurt",
+            "chinese": "受伤"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "or",
+          "translation": "否则",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "so",
+          "translation": "所以",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "but",
+          "translation": "但是",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "and",
+          "translation": "并且",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Follow the safety instructions, or you may get hurt.",
+      "complete_translation": "遵守安全说明，否则你可能会受伤。",
+      "explanation": "祈使句 + or + 陈述句，表示“否则”，提醒遵守安全说明以免受伤。"
+    },
+    {
+      "id": 7,
+      "question": "He missed the early bus _____ got up late.",
+      "question_translation": {
+        "full": "他错过了早班公交车，因为他起床晚了。",
+        "items": [
+          {
+            "english": "miss the early bus",
+            "chinese": "错过早班公交车"
+          },
+          {
+            "english": "get up late",
+            "chinese": "起床晚"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "but",
+          "translation": "但是",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "though",
+          "translation": "虽然",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "so",
+          "translation": "所以",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "because",
+          "translation": "因为",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "He missed the early bus because got up late.",
+      "complete_translation": "他错过了早班公交车，因为他起床晚了。",
+      "explanation": "because 引导原因状语从句，解释错过早班公交车的原因。"
+    },
+    {
+      "id": 8,
+      "question": "At school, some students are active _____ some are shy.",
+      "question_translation": {
+        "full": "在学校，有些学生很活跃，而有些学生很害羞。",
+        "items": [
+          {
+            "english": "active",
+            "chinese": "活跃的"
+          },
+          {
+            "english": "shy",
+            "chinese": "害羞的"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "while",
+          "translation": "而；然而",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "although",
+          "translation": "虽然",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "so",
+          "translation": "所以",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "as",
+          "translation": "如；像",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "At school, some students are active while some are shy.",
+      "complete_translation": "在学校，有些学生很活跃，而有些学生很害羞。",
+      "explanation": "while 在此表示对比，意为“而；然而”，连接两种不同的情况。"
+    },
+    {
+      "id": 9,
+      "question": "He is very old, _____ he still works very hard.",
+      "question_translation": {
+        "full": "他年纪很大了，但是他仍然工作很努力。",
+        "items": [
+          {
+            "english": "very old",
+            "chinese": "年纪很大"
+          },
+          {
+            "english": "still",
+            "chinese": "仍然"
+          },
+          {
+            "english": "work hard",
+            "chinese": "努力工作"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "but",
+          "translation": "但是",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "if",
+          "translation": "如果",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "when",
+          "translation": "当",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "as",
+          "translation": "如；像",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "He is very old, but he still works very hard.",
+      "complete_translation": "他年纪很大了，但是他仍然工作很努力。",
+      "explanation": "but 表示转折，连接“年纪很大”和“仍然努力工作”这两个对比情况。"
+    },
+    {
+      "id": 10,
+      "question": "The environment will be much worse _____ everyone has a sense of protecting it.",
+      "question_translation": {
+        "full": "除非每个人都有保护环境的意识，否则环境会变得更糟。",
+        "items": [
+          {
+            "english": "environment",
+            "chinese": "环境"
+          },
+          {
+            "english": "much worse",
+            "chinese": "更糟"
+          },
+          {
+            "english": "a sense of",
+            "chinese": "……的意识"
+          },
+          {
+            "english": "protect",
+            "chinese": "保护"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "so that",
+          "translation": "以便",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "because",
+          "translation": "因为",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "if",
+          "translation": "如果",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "unless",
+          "translation": "除非",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "The environment will be much worse unless everyone has a sense of protecting it.",
+      "complete_translation": "除非每个人都有保护环境的意识，否则环境会变得更糟。",
+      "explanation": "unless 意为“除非”，相当于 if...not。句意是除非每个人都具有环保意识，否则环境将会恶化。"
     }
   ]
 }
