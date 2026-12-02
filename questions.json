@@ -210,7 +210,7 @@
     },
     {
       "id": 5,
-      "question": "—Mary, what about the fried chicken?\\n—It tastes nice, _____ it's bad for you to eat too much.",
+      "question": "(6.6)—Mary, what about the fried chicken?\\n—It tastes nice, _____ it's bad for you to eat too much.",
       "question_translation": {
         "full": "——玛丽，炸鸡怎么样？——味道不错，但是吃太多对你有害。",
         "items": [
@@ -269,7 +269,7 @@
     },
     {
       "id": 6,
-      "question": "If Tom _____ Mike asks for their car, tell him to come tomorrow.",
+      "question": "(7.1)If Tom _____ Mike asks for their car, tell him to come tomorrow.",
       "question_translation": {
         "full": "如果汤姆或迈克来要他们的车，就告诉他明天来。",
         "items": [
@@ -324,7 +324,7 @@
     },
     {
       "id": 7,
-      "question": "It's a long time _____ we met last.",
+      "question": "(7.2)It's a long time _____ we met last.",
       "question_translation": {
         "full": "自从我们上次见面以来，已经过了很长时间。",
         "items": [
@@ -379,7 +379,7 @@
     },
     {
       "id": 8,
-      "question": "It was on Sunday _____ I received a gift from my friend.",
+      "question": "(7.13)It was on Sunday _____ I received a gift from my friend.",
       "question_translation": {
         "full": "我是在星期日收到朋友送的礼物的。",
         "items": [
@@ -427,6 +427,391 @@
       "complete_sentence": "It was on Sunday that I received a gift from my friend.",
       "complete_translation": "我是在星期日收到朋友送的礼物的。",
       "explanation": "考查强调句型 It is/was + 被强调部分 + that + 其他成分，此句强调 on Sunday。"
+    },
+    {
+      "id": 9,
+      "question": "(8.8)I hope you don't mind me asking, _____ where did you buy those shoes?",
+      "question_translation": {
+        "full": "希望你不介意我问一下，你是在哪里买的那双鞋？",
+        "items": [
+          {
+            "english": "don't mind",
+            "chinese": "不介意"
+          },
+          {
+            "english": "ask",
+            "chinese": "询问；问"
+          },
+          {
+            "english": "where",
+            "chinese": "在哪里"
+          },
+          {
+            "english": "those shoes",
+            "chinese": "那双鞋"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "so",
+          "translation": "所以；因此",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "and",
+          "translation": "并且；和",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "yet",
+          "translation": "然而；但是",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "but",
+          "translation": "但是；不过",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "I hope you don't mind me asking, but where did you buy those shoes?",
+      "complete_translation": "希望你不介意我问一下，你是在哪里买的那双鞋？",
+      "explanation": "but 在此处表示转折或语气上的衔接，意为“不过；但是”，用于委婉地引出后面的问题。"
+    },
+    {
+      "id": 10,
+      "question": "(9.2)Some people never seem to put on weight _____ others are always on a diet.",
+      "question_translation": {
+        "full": "有些人似乎永远不会发胖，而另一些人却总是在节食。",
+        "items": [
+          {
+            "english": "some people",
+            "chinese": "一些人"
+          },
+          {
+            "english": "put on weight",
+            "chinese": "增加体重；发胖"
+          },
+          {
+            "english": "others",
+            "chinese": "其他人；另一些人"
+          },
+          {
+            "english": "be on a diet",
+            "chinese": "节食"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "while",
+          "translation": "而；然而（表示对比）",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "or",
+          "translation": "或者；否则",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "since",
+          "translation": "自从；因为",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "for",
+          "translation": "因为；为了",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Some people never seem to put on weight while others are always on a diet.",
+      "complete_translation": "有些人似乎永远不会发胖，而另一些人却总是在节食。",
+      "explanation": "while 在此处作并列连词，表示两种情况之间的对比，意为“而；然而”。"
+    },
+    {
+      "id": 11,
+      "question": "(10.8)Hurry up, _____ we'll be late for the film.",
+      "question_translation": {
+        "full": "快点，否则我们看电影就要迟到了。",
+        "items": [
+          {
+            "english": "hurry up",
+            "chinese": "快点；赶快"
+          },
+          {
+            "english": "be late for",
+            "chinese": "……迟到"
+          },
+          {
+            "english": "film",
+            "chinese": "电影"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "and",
+          "translation": "并且；和",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "but",
+          "translation": "但是",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "so",
+          "translation": "所以；因此",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "or",
+          "translation": "否则；不然",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Hurry up, or we'll be late for the film.",
+      "complete_translation": "快点，否则我们看电影就要迟到了。",
+      "explanation": "祈使句 + or + 陈述句，表示“……，否则……”。"
+    },
+    {
+      "id": 12,
+      "question": "(12.7)Which club do you prefer to join, the chess club _____ the dancing club?",
+      "question_translation": {
+        "full": "你更喜欢参加哪个俱乐部，国际象棋俱乐部还是舞蹈俱乐部？",
+        "items": [
+          {
+            "english": "prefer to do",
+            "chinese": "更喜欢做……"
+          },
+          {
+            "english": "join",
+            "chinese": "参加；加入"
+          },
+          {
+            "english": "chess club",
+            "chinese": "国际象棋俱乐部"
+          },
+          {
+            "english": "dancing club",
+            "chinese": "舞蹈俱乐部"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "so",
+          "translation": "所以；因此",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "but",
+          "translation": "但是",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "or",
+          "translation": "或者；还是（用于选择疑问句）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "for",
+          "translation": "因为；为了",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "Which club do you prefer to join, the chess club or the dancing club?",
+      "complete_translation": "你更喜欢参加哪个俱乐部，国际象棋俱乐部还是舞蹈俱乐部？",
+      "explanation": "选择疑问句中用 or 连接供选择的两个对象，意为“还是”。"
+    },
+    {
+      "id": 13,
+      "question": "(14.11)It's hard for us to say goodbye _____ we have so many happy days to remember.",
+      "question_translation": {
+        "full": "我们很难说再见，因为有那么多快乐的日子值得我们回忆。",
+        "items": [
+          {
+            "english": "it's hard for sb. to do sth.",
+            "chinese": "对某人来说做某事很难"
+          },
+          {
+            "english": "say goodbye",
+            "chinese": "说再见；告别"
+          },
+          {
+            "english": "so many",
+            "chinese": "如此多的"
+          },
+          {
+            "english": "happy days",
+            "chinese": "快乐的日子"
+          },
+          {
+            "english": "remember",
+            "chinese": "记住；回忆"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "because",
+          "translation": "因为",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "so that",
+          "translation": "以便；为了",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "although",
+          "translation": "虽然；尽管",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "until",
+          "translation": "直到",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "It's hard for us to say goodbye because we have so many happy days to remember.",
+      "complete_translation": "我们很难说再见，因为有那么多快乐的日子值得我们回忆。",
+      "explanation": "后半句说明难以告别的原因，因此用 because 引导原因状语从句，意为“因为”。"
+    },
+    {
+      "id": 14,
+      "question": "(15.5)_____ you do more exercises, you will get a better grade.",
+      "question_translation": {
+        "full": "如果你多做练习，你就会取得更好的成绩。",
+        "items": [
+          {
+            "english": "do exercises",
+            "chinese": "做练习"
+          },
+          {
+            "english": "more",
+            "chinese": "更多的"
+          },
+          {
+            "english": "get a better grade",
+            "chinese": "取得更好的成绩"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "Until",
+          "translation": "直到",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "Though",
+          "translation": "虽然；尽管",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "Unless",
+          "translation": "除非；如果不",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "If",
+          "translation": "如果",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "If you do more exercises, you will get a better grade.",
+      "complete_translation": "如果你多做练习，你就会取得更好的成绩。",
+      "explanation": "if 引导条件状语从句。主句使用一般将来时 will get，从句使用一般现在时 do，遵循“主将从现”的规则。"
+    },
+    {
+      "id": 15,
+      "question": "(15.9)He is only ten months. He can _____ read _____ write.",
+      "question_translation": {
+        "full": "他只有十个月大，既不会读，也不会写。",
+        "items": [
+          {
+            "english": "only",
+            "chinese": "只有"
+          },
+          {
+            "english": "ten months",
+            "chinese": "十个月"
+          },
+          {
+            "english": "read",
+            "chinese": "阅读；读"
+          },
+          {
+            "english": "write",
+            "chinese": "写；写字"
+          },
+          {
+            "english": "neither ... nor ...",
+            "chinese": "既不……也不……"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "either; or",
+          "translation": "或者……或者……；要么……要么……",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "neither; nor",
+          "translation": "既不……也不……",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "both; and",
+          "translation": "两者都；既……又……",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "so; that",
+          "translation": "如此……以至于……",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "He is only ten months. He can neither read nor write.",
+      "complete_translation": "他只有十个月大，既不会读，也不会写。",
+      "explanation": "neither ... nor ... 意为“既不……也不……”，连接两个并列成分，表示两者都不。"
     }
   ]
 }
