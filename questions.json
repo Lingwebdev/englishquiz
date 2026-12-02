@@ -2,497 +2,431 @@
   "questions": [
     {
       "id": 1,
-      "question": "The doctors worked for ten hours, _____ nobody took a break.",
+      "question": "(1.14)_____ Professor Wang can't come tomorrow, we will have to cancel the lecture.",
       "question_translation": {
-        "full": "医生们工作了十个小时，但是没有人休息。",
+        "full": "如果王教授明天不能来，我们就不得不取消讲座。",
         "items": [
           {
-            "english": "work for ten hours",
-            "chinese": "工作十个小时"
+            "english": "Professor Wang",
+            "chinese": "王教授"
           },
           {
-            "english": "take a break",
-            "chinese": "休息"
+            "english": "can't come tomorrow",
+            "chinese": "明天不能来"
+          },
+          {
+            "english": "cancel the lecture",
+            "chinese": "取消讲座"
+          },
+          {
+            "english": "have to",
+            "chinese": "不得不；必须"
           }
         ]
       },
       "choices": [
         {
           "id": "A",
-          "text": "so",
-          "translation": "所以",
+          "text": "If",
+          "translation": "如果",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "Because",
+          "translation": "因为",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "Before",
+          "translation": "在……之前",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "Although",
+          "translation": "虽然",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "If Professor Wang can't come tomorrow, we will have to cancel the lecture.",
+      "complete_translation": "如果王教授明天不能来，我们就不得不取消讲座。",
+      "explanation": "考查条件状语从句，If 表示“如果”，引出条件。"
+    },
+    {
+      "id": 2,
+      "question": "(2.6)He took a cold shower and toweled himself _____ he wore clean clothes.",
+      "question_translation": {
+        "full": "他洗了个冷水澡，擦干身体，然后穿上干净的衣服。",
+        "items": [
+          {
+            "english": "take a cold shower",
+            "chinese": "洗冷水澡"
+          },
+          {
+            "english": "towel oneself",
+            "chinese": "用毛巾擦干身体"
+          },
+          {
+            "english": "wear clean clothes",
+            "chinese": "穿干净的衣服"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "before",
+          "translation": "在……之前",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "after",
+          "translation": "在……之后",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "but",
+          "translation": "但是",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "until",
+          "translation": "直到",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "He took a cold shower and toweled himself before he wore clean clothes.",
+      "complete_translation": "他洗了个冷水澡，擦干身体，然后穿上干净的衣服。",
+      "explanation": "考查时间连词 before。擦干身体发生在穿干净衣服之前。"
+    },
+    {
+      "id": 3,
+      "question": "(4.14)Aaron was reading a book _____ Carl was sleeping.",
+      "question_translation": {
+        "full": "卡尔睡觉的时候，艾伦正在读书。",
+        "items": [
+          {
+            "english": "read a book",
+            "chinese": "读书"
+          },
+          {
+            "english": "was reading",
+            "chinese": "正在读（过去进行时）"
+          },
+          {
+            "english": "was sleeping",
+            "chinese": "正在睡觉（过去进行时）"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "until",
+          "translation": "直到",
           "is_correct": false
         },
         {
           "id": "B",
           "text": "for",
-          "translation": "因为",
+          "translation": "因为；由于",
           "is_correct": false
         },
         {
           "id": "C",
-          "text": "but",
-          "translation": "但是",
-          "is_correct": true
+          "text": "before",
+          "translation": "在……之前",
+          "is_correct": false
         },
         {
           "id": "D",
-          "text": "or",
-          "translation": "或者",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "C",
-      "complete_sentence": "The doctors worked for ten hours, but nobody took a break.",
-      "complete_translation": "医生们工作了十个小时，但是没有人休息。",
-      "explanation": "but 表示转折，前后句意为“工作了十个小时，但是没有人休息”，符合逻辑。"
-    },
-    {
-      "id": 2,
-      "question": "I like playing football _____ he likes playing basketball.",
-      "question_translation": {
-        "full": "我喜欢踢足球，而他喜欢打篮球。",
-        "items": [
-          {
-            "english": "play football",
-            "chinese": "踢足球"
-          },
-          {
-            "english": "play basketball",
-            "chinese": "打篮球"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "when",
-          "translation": "当",
-          "is_correct": false
-        },
-        {
-          "id": "B",
-          "text": "because",
-          "translation": "因为",
-          "is_correct": false
-        },
-        {
-          "id": "C",
           "text": "while",
-          "translation": "而；然而",
-          "is_correct": true
-        },
-        {
-          "id": "D",
-          "text": "as",
-          "translation": "如；像",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "C",
-      "complete_sentence": "I like playing football while he likes playing basketball.",
-      "complete_translation": "我喜欢踢足球，而他喜欢打篮球。",
-      "explanation": "while 在此表示两种情况的对比，意为“而；然而”。"
-    },
-    {
-      "id": 3,
-      "question": "Smoking is harmful, _____ to smokers, _____ to non-smokers.",
-      "question_translation": {
-        "full": "吸烟不仅对吸烟者有害，而且对不吸烟者也有害。",
-        "items": [
-          {
-            "english": "smoking",
-            "chinese": "吸烟"
-          },
-          {
-            "english": "harmful",
-            "chinese": "有害的"
-          },
-          {
-            "english": "smokers",
-            "chinese": "吸烟者"
-          },
-          {
-            "english": "non-smokers",
-            "chinese": "不吸烟者"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "not; but",
-          "translation": "不是；而是",
-          "is_correct": false
-        },
-        {
-          "id": "B",
-          "text": "both; and",
-          "translation": "两者都",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "not only; but also",
-          "translation": "不仅；而且",
-          "is_correct": true
-        },
-        {
-          "id": "D",
-          "text": "neither; nor",
-          "translation": "既不；也不",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "C",
-      "complete_sentence": "Smoking is harmful, not only; but also to smokers, not only; but also to non-smokers.",
-      "complete_translation": "吸烟不仅对吸烟者有害，而且对不吸烟者也有害。",
-      "explanation": "考查 not only...but also...，意为“不仅……而且……”，连接两个并列成分。"
-    },
-    {
-      "id": 4,
-      "question": "It is _____ too cold _____ too hot in Kunming.",
-      "question_translation": {
-        "full": "昆明不是太冷就是太热。",
-        "items": [
-          {
-            "english": "too cold",
-            "chinese": "太冷"
-          },
-          {
-            "english": "too hot",
-            "chinese": "太热"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "neither; or",
-          "translation": "既不；也不",
-          "is_correct": false
-        },
-        {
-          "id": "B",
-          "text": "neither; nor",
-          "translation": "既不；也不",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "both; and",
-          "translation": "两者都",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "either; or",
-          "translation": "或者；要么",
+          "translation": "当……的时候",
           "is_correct": true
         }
       ],
       "correct_answer": "D",
-      "complete_sentence": "It is either; or too cold either; or too hot in Kunming.",
-      "complete_translation": "昆明不是太冷就是太热。",
-      "explanation": "either...or... 表示“要么……要么……”。句意表达两种可能情况。"
+      "complete_sentence": "Aaron was reading a book while Carl was sleeping.",
+      "complete_translation": "卡尔睡觉的时候，艾伦正在读书。",
+      "explanation": "while 连接两个同时进行的动作，此处两个分句均使用过去进行时。"
     },
     {
-      "id": 5,
-      "question": "Hurry up, _____ you will miss the early train.",
+      "id": 4,
+      "question": "(5.14)My mother will take me to the park _____ she is free.",
       "question_translation": {
-        "full": "快点，否则你会错过早班火车。",
+        "full": "如果我妈妈有空，她就会带我去公园。",
         "items": [
           {
-            "english": "hurry up",
-            "chinese": "快点"
+            "english": "take me to the park",
+            "chinese": "带我去公园"
           },
           {
-            "english": "miss the early train",
-            "chinese": "错过早班火车"
+            "english": "be free",
+            "chinese": "有空"
+          },
+          {
+            "english": "will take",
+            "chinese": "将带"
           }
         ]
       },
       "choices": [
         {
           "id": "A",
-          "text": "or",
-          "translation": "否则",
-          "is_correct": true
-        },
-        {
-          "id": "B",
-          "text": "and",
-          "translation": "并且",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "if",
-          "translation": "如果",
-          "is_correct": false
-        },
-        {
-          "id": "D",
           "text": "unless",
           "translation": "除非",
           "is_correct": false
-        }
-      ],
-      "correct_answer": "A",
-      "complete_sentence": "Hurry up, or you will miss the early train.",
-      "complete_translation": "快点，否则你会错过早班火车。",
-      "explanation": "祈使句 + or + 陈述句，表示“快点，否则……”，or 表示否则。"
-    },
-    {
-      "id": 6,
-      "question": "Follow the safety instructions, _____ you may get hurt.",
-      "question_translation": {
-        "full": "遵守安全说明，否则你可能会受伤。",
-        "items": [
-          {
-            "english": "follow",
-            "chinese": "遵守"
-          },
-          {
-            "english": "safety instructions",
-            "chinese": "安全说明"
-          },
-          {
-            "english": "get hurt",
-            "chinese": "受伤"
-          }
-        ]
-      },
-      "choices": [
+        },
         {
-          "id": "A",
-          "text": "or",
-          "translation": "否则",
+          "id": "B",
+          "text": "if",
+          "translation": "如果",
           "is_correct": true
         },
         {
-          "id": "B",
-          "text": "so",
-          "translation": "所以",
-          "is_correct": false
-        },
-        {
           "id": "C",
-          "text": "but",
-          "translation": "但是",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "and",
-          "translation": "并且",
-          "is_correct": false
-        }
-      ],
-      "correct_answer": "A",
-      "complete_sentence": "Follow the safety instructions, or you may get hurt.",
-      "complete_translation": "遵守安全说明，否则你可能会受伤。",
-      "explanation": "祈使句 + or + 陈述句，表示“否则”，提醒遵守安全说明以免受伤。"
-    },
-    {
-      "id": 7,
-      "question": "He missed the early bus _____ got up late.",
-      "question_translation": {
-        "full": "他错过了早班公交车，因为他起床晚了。",
-        "items": [
-          {
-            "english": "miss the early bus",
-            "chinese": "错过早班公交车"
-          },
-          {
-            "english": "get up late",
-            "chinese": "起床晚"
-          }
-        ]
-      },
-      "choices": [
-        {
-          "id": "A",
-          "text": "but",
-          "translation": "但是",
-          "is_correct": false
-        },
-        {
-          "id": "B",
           "text": "though",
           "translation": "虽然",
           "is_correct": false
         },
         {
-          "id": "C",
-          "text": "so",
-          "translation": "所以",
-          "is_correct": false
-        },
-        {
           "id": "D",
           "text": "because",
           "translation": "因为",
-          "is_correct": true
+          "is_correct": false
         }
       ],
-      "correct_answer": "D",
-      "complete_sentence": "He missed the early bus because got up late.",
-      "complete_translation": "他错过了早班公交车，因为他起床晚了。",
-      "explanation": "because 引导原因状语从句，解释错过早班公交车的原因。"
+      "correct_answer": "B",
+      "complete_sentence": "My mother will take me to the park if she is free.",
+      "complete_translation": "如果我妈妈有空，她就会带我去公园。",
+      "explanation": "if 引导条件状语从句，主句使用一般将来时，从句通常使用一般现在时。"
     },
     {
-      "id": 8,
-      "question": "At school, some students are active _____ some are shy.",
+      "id": 5,
+      "question": "—Mary, what about the fried chicken?\\n—It tastes nice, _____ it's bad for you to eat too much.",
       "question_translation": {
-        "full": "在学校，有些学生很活跃，而有些学生很害羞。",
+        "full": "——玛丽，炸鸡怎么样？——味道不错，但是吃太多对你有害。",
         "items": [
           {
-            "english": "active",
-            "chinese": "活跃的"
+            "english": "what about",
+            "chinese": "……怎么样"
           },
           {
-            "english": "shy",
-            "chinese": "害羞的"
+            "english": "fried chicken",
+            "chinese": "炸鸡"
+          },
+          {
+            "english": "taste nice",
+            "chinese": "味道不错"
+          },
+          {
+            "english": "be bad for",
+            "chinese": "对……有害"
+          },
+          {
+            "english": "too much",
+            "chinese": "太多"
           }
         ]
       },
       "choices": [
         {
           "id": "A",
-          "text": "while",
-          "translation": "而；然而",
-          "is_correct": true
-        },
-        {
-          "id": "B",
-          "text": "although",
-          "translation": "虽然",
-          "is_correct": false
-        },
-        {
-          "id": "C",
           "text": "so",
           "translation": "所以",
           "is_correct": false
         },
         {
-          "id": "D",
-          "text": "as",
-          "translation": "如；像",
+          "id": "B",
+          "text": "or",
+          "translation": "或者；否则",
           "is_correct": false
-        }
-      ],
-      "correct_answer": "A",
-      "complete_sentence": "At school, some students are active while some are shy.",
-      "complete_translation": "在学校，有些学生很活跃，而有些学生很害羞。",
-      "explanation": "while 在此表示对比，意为“而；然而”，连接两种不同的情况。"
-    },
-    {
-      "id": 9,
-      "question": "He is very old, _____ he still works very hard.",
-      "question_translation": {
-        "full": "他年纪很大了，但是他仍然工作很努力。",
-        "items": [
-          {
-            "english": "very old",
-            "chinese": "年纪很大"
-          },
-          {
-            "english": "still",
-            "chinese": "仍然"
-          },
-          {
-            "english": "work hard",
-            "chinese": "努力工作"
-          }
-        ]
-      },
-      "choices": [
+        },
         {
-          "id": "A",
+          "id": "C",
+          "text": "and",
+          "translation": "而且；和",
+          "is_correct": false
+        },
+        {
+          "id": "D",
           "text": "but",
           "translation": "但是",
           "is_correct": true
-        },
-        {
-          "id": "B",
-          "text": "if",
-          "translation": "如果",
-          "is_correct": false
-        },
-        {
-          "id": "C",
-          "text": "when",
-          "translation": "当",
-          "is_correct": false
-        },
-        {
-          "id": "D",
-          "text": "as",
-          "translation": "如；像",
-          "is_correct": false
         }
       ],
-      "correct_answer": "A",
-      "complete_sentence": "He is very old, but he still works very hard.",
-      "complete_translation": "他年纪很大了，但是他仍然工作很努力。",
-      "explanation": "but 表示转折，连接“年纪很大”和“仍然努力工作”这两个对比情况。"
+      "correct_answer": "D",
+      "complete_sentence": "—Mary, what about the fried chicken? —It tastes nice, but it's bad for you to eat too much.",
+      "complete_translation": "——玛丽，炸鸡怎么样？——味道不错，但是吃太多对你有害。",
+      "explanation": "but 表示转折：炸鸡味道不错，但是吃太多对身体有害。"
     },
     {
-      "id": 10,
-      "question": "The environment will be much worse _____ everyone has a sense of protecting it.",
+      "id": 6,
+      "question": "If Tom _____ Mike asks for their car, tell him to come tomorrow.",
       "question_translation": {
-        "full": "除非每个人都有保护环境的意识，否则环境会变得更糟。",
+        "full": "如果汤姆或迈克来要他们的车，就告诉他明天来。",
         "items": [
           {
-            "english": "environment",
-            "chinese": "环境"
+            "english": "ask for",
+            "chinese": "索要"
           },
           {
-            "english": "much worse",
-            "chinese": "更糟"
+            "english": "their car",
+            "chinese": "他们的车"
           },
           {
-            "english": "a sense of",
-            "chinese": "……的意识"
+            "english": "tell him to come",
+            "chinese": "告诉他来"
           },
           {
-            "english": "protect",
-            "chinese": "保护"
+            "english": "tomorrow",
+            "chinese": "明天"
           }
         ]
       },
       "choices": [
         {
           "id": "A",
-          "text": "so that",
-          "translation": "以便",
-          "is_correct": false
+          "text": "or",
+          "translation": "或者",
+          "is_correct": true
         },
         {
           "id": "B",
-          "text": "because",
-          "translation": "因为",
+          "text": "and",
+          "translation": "和；而且",
           "is_correct": false
         },
         {
           "id": "C",
-          "text": "if",
-          "translation": "如果",
+          "text": "with",
+          "translation": "和；带着",
           "is_correct": false
         },
         {
           "id": "D",
-          "text": "unless",
-          "translation": "除非",
+          "text": "but",
+          "translation": "但是",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "If Tom or Mike asks for their car, tell him to come tomorrow.",
+      "complete_translation": "如果汤姆或迈克来要他们的车，就告诉他明天来。",
+      "explanation": "Tom or Mike 表示“汤姆或迈克”；谓语按就近原则与 Mike 一致，用 asks。"
+    },
+    {
+      "id": 7,
+      "question": "It's a long time _____ we met last.",
+      "question_translation": {
+        "full": "自从我们上次见面以来，已经过了很长时间。",
+        "items": [
+          {
+            "english": "a long time",
+            "chinese": "很长时间"
+          },
+          {
+            "english": "since",
+            "chinese": "自从"
+          },
+          {
+            "english": "meet",
+            "chinese": "见面"
+          },
+          {
+            "english": "last",
+            "chinese": "上一次"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "so",
+          "translation": "所以",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "after",
+          "translation": "在……之后",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "since",
+          "translation": "自从",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "before",
+          "translation": "在……之前",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "It's a long time since we met last.",
+      "complete_translation": "自从我们上次见面以来，已经过了很长时间。",
+      "explanation": "It's a long time since ... 是常见句型，表示“自从……以来已经很长时间了”。"
+    },
+    {
+      "id": 8,
+      "question": "It was on Sunday _____ I received a gift from my friend.",
+      "question_translation": {
+        "full": "我是在星期日收到朋友送的礼物的。",
+        "items": [
+          {
+            "english": "on Sunday",
+            "chinese": "在星期日"
+          },
+          {
+            "english": "receive a gift",
+            "chinese": "收到礼物"
+          },
+          {
+            "english": "from my friend",
+            "chinese": "来自我的朋友"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "since",
+          "translation": "自从",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "when",
+          "translation": "当……时",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "as",
+          "translation": "当……时；因为；如同",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "that",
+          "translation": "强调句型中的连接词",
           "is_correct": true
         }
       ],
       "correct_answer": "D",
-      "complete_sentence": "The environment will be much worse unless everyone has a sense of protecting it.",
-      "complete_translation": "除非每个人都有保护环境的意识，否则环境会变得更糟。",
-      "explanation": "unless 意为“除非”，相当于 if...not。句意是除非每个人都具有环保意识，否则环境将会恶化。"
+      "complete_sentence": "It was on Sunday that I received a gift from my friend.",
+      "complete_translation": "我是在星期日收到朋友送的礼物的。",
+      "explanation": "考查强调句型 It is/was + 被强调部分 + that + 其他成分，此句强调 on Sunday。"
     }
   ]
 }
