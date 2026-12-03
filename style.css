@@ -29,11 +29,15 @@ header h1 {
     font-size: 18px;
 }
 
+
 .main-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
     padding: 20px;
+
+    /* Keep both panels within the visible screen */
+    height: calc(100vh - 70px);
     align-items: stretch;
 }
 
@@ -42,8 +46,22 @@ header h1 {
     background: white;
     padding: 25px;
     border-radius: 12px;
-    min-height: 550px;
+    min-height: 0;
+    height: 100%;
     box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+/* Keep the question panel stationary */
+.question-panel {
+    overflow-y: auto;
+}
+
+/* Give the explanation panel its own scrollbar */
+.explanation-panel {
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #9ca3af #f1f4f9;
 }
 
 .panel-heading {
@@ -272,6 +290,14 @@ button:disabled {
 @media (max-width: 800px) {
     .main-container {
         grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .question-panel,
+    .explanation-panel {
+        height: auto;
+        min-height: auto;
+        overflow-y: visible;
     }
 
     header {
