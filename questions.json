@@ -5,7 +5,24 @@
       "question": "You have to be _____ and wait until I finish my work.",
       "question_translation": {
         "full": "你必须有耐心，等我完成工作。",
-        "items": []
+        "items": [
+          {
+            "english": "have to",
+            "chinese": "必须；不得不"
+          },
+          {
+            "english": "be patient",
+            "chinese": "有耐心"
+          },
+          {
+            "english": "wait until",
+            "chinese": "等到……为止"
+          },
+          {
+            "english": "finish my work",
+            "chinese": "完成我的工作"
+          }
+        ]
       },
       "choices": [
         {
@@ -29,7 +46,7 @@
         {
           "id": "D",
           "text": "active",
-          "translation": "积极的",
+          "translation": "积极的；活跃的",
           "is_correct": false
         }
       ],
@@ -43,7 +60,24 @@
       "question": "I live near a big supermarket. It's very _____.",
       "question_translation": {
         "full": "我住在一家大型超市附近。那非常方便。",
-        "items": []
+        "items": [
+          {
+            "english": "live near",
+            "chinese": "住在……附近"
+          },
+          {
+            "english": "a big supermarket",
+            "chinese": "一家大型超市"
+          },
+          {
+            "english": "very",
+            "chinese": "非常"
+          },
+          {
+            "english": "convenient",
+            "chinese": "方便的"
+          }
+        ]
       },
       "choices": [
         {
@@ -81,7 +115,24 @@
       "question": "It can't be _____ for her to finish it by herself.",
       "question_translation": {
         "full": "对她来说，独自完成这件事不可能是容易的。",
-        "items": []
+        "items": [
+          {
+            "english": "can't be",
+            "chinese": "不可能是"
+          },
+          {
+            "english": "for her",
+            "chinese": "对她来说"
+          },
+          {
+            "english": "finish it",
+            "chinese": "完成它／这件事"
+          },
+          {
+            "english": "by herself",
+            "chinese": "她独自；靠她自己"
+          }
+        ]
       },
       "choices": [
         {
@@ -112,20 +163,37 @@
       "correct_answer": "B",
       "complete_sentence": "It can't be easy for her to finish it by herself.",
       "complete_translation": "对她来说，独自完成这件事不可能是容易的。",
-      "explanation": "It is + 形容词 + for sb. + to do 为常见句型，此处需形容词 easy。"
+      "explanation": "句型为 It is + 形容词 + for sb. + to do sth.，此处需要形容词 easy。"
     },
     {
       "id": 4,
       "question": "The report gives a _____ picture of the company's future development.",
       "question_translation": {
         "full": "这份报告清晰地描绘了公司的未来发展。",
-        "items": []
+        "items": [
+          {
+            "english": "report",
+            "chinese": "报告"
+          },
+          {
+            "english": "give a ... picture of",
+            "chinese": "对……作出……的描述／描绘"
+          },
+          {
+            "english": "company",
+            "chinese": "公司"
+          },
+          {
+            "english": "future development",
+            "chinese": "未来发展"
+          }
+        ]
       },
       "choices": [
         {
           "id": "A",
           "text": "central",
-          "translation": "中心的",
+          "translation": "中心的；主要的",
           "is_correct": false
         },
         {
@@ -143,21 +211,42 @@
         {
           "id": "D",
           "text": "clear",
-          "translation": "清晰的",
+          "translation": "清晰的；明确的",
           "is_correct": true
         }
       ],
       "correct_answer": "D",
       "complete_sentence": "The report gives a clear picture of the company's future development.",
       "complete_translation": "这份报告清晰地描绘了公司的未来发展。",
-      "explanation": "clear picture 表示“清晰的描述／图景”。"
+      "explanation": "clear picture 是常见搭配，意为“清晰的描述／图景”。"
     },
     {
       "id": 5,
       "question": "—Can I make an appointment with Dr. Smith this afternoon? —Sorry, I'm afraid he is not _____ because he has a patient to operate on.",
       "question_translation": {
         "full": "——我今天下午可以预约史密斯医生吗？——抱歉，恐怕他没空，因为他有一位病人要做手术。",
-        "items": []
+        "items": [
+          {
+            "english": "make an appointment with",
+            "chinese": "与……预约"
+          },
+          {
+            "english": "this afternoon",
+            "chinese": "今天下午"
+          },
+          {
+            "english": "I'm afraid",
+            "chinese": "恐怕"
+          },
+          {
+            "english": "available",
+            "chinese": "有空的；可用的"
+          },
+          {
+            "english": "operate on a patient",
+            "chinese": "给病人做手术"
+          }
+        ]
       },
       "choices": [
         {
@@ -169,13 +258,13 @@
         {
           "id": "B",
           "text": "available",
-          "translation": "有空的",
+          "translation": "有空的；可用的",
           "is_correct": true
         },
         {
           "id": "C",
           "text": "accessible",
-          "translation": "可接近的",
+          "translation": "可进入的；可接近的",
           "is_correct": false
         },
         {
@@ -188,14 +277,35 @@
       "correct_answer": "B",
       "complete_sentence": "—Can I make an appointment with Dr. Smith this afternoon? —Sorry, I'm afraid he is not available because he has a patient to operate on.",
       "complete_translation": "——我今天下午可以预约史密斯医生吗？——抱歉，恐怕他没空，因为他有一位病人要做手术。",
-      "explanation": "available 表示“有空的”，符合医生正在做手术的语境。"
+      "explanation": "available 表示“有空的；有时间的”，符合医生正在给病人做手术的语境。"
     },
     {
       "id": 6,
       "question": "The new stadium being built for the next Winter Olympic Games will be _____ the present one.",
       "question_translation": {
         "full": "为下一届冬季奥运会建造的新体育场将是现有体育场的三倍大。",
-        "items": []
+        "items": [
+          {
+            "english": "stadium",
+            "chinese": "体育场"
+          },
+          {
+            "english": "being built",
+            "chinese": "正在建造（现在分词被动结构）"
+          },
+          {
+            "english": "the next Winter Olympic Games",
+            "chinese": "下一届冬季奥运会"
+          },
+          {
+            "english": "three times as big as",
+            "chinese": "是……的三倍大"
+          },
+          {
+            "english": "the present one",
+            "chinese": "现有的那个"
+          }
+        ]
       },
       "choices": [
         {
@@ -226,32 +336,49 @@
       "correct_answer": "B",
       "complete_sentence": "The new stadium being built for the next Winter Olympic Games will be three times as big as the present one.",
       "complete_translation": "为下一届冬季奥运会建造的新体育场将是现有体育场的三倍大。",
-      "explanation": "倍数结构为“倍数 + as + 形容词原级 + as”。"
+      "explanation": "倍数表达结构为“倍数 + as + 形容词原级 + as”，因此选 three times as big as。"
     },
     {
       "id": 7,
       "question": "The children sitting behind can't hear you clearly, so you have to speak _____.",
       "question_translation": {
         "full": "坐在后面的孩子们听不清你说的话，所以你必须说得更大声。",
-        "items": []
+        "items": [
+          {
+            "english": "the children sitting behind",
+            "chinese": "坐在后面的孩子们"
+          },
+          {
+            "english": "can't hear ... clearly",
+            "chinese": "听不清……"
+          },
+          {
+            "english": "so",
+            "chinese": "所以"
+          },
+          {
+            "english": "speak louder",
+            "chinese": "说得更大声"
+          }
+        ]
       },
       "choices": [
         {
           "id": "A",
           "text": "loud",
-          "translation": "大声的",
+          "translation": "大声的；响亮的",
           "is_correct": false
         },
         {
           "id": "B",
           "text": "louder",
-          "translation": "更大声地",
+          "translation": "更大声地；更响亮地",
           "is_correct": true
         },
         {
           "id": "C",
           "text": "quietly",
-          "translation": "轻声地",
+          "translation": "安静地；轻声地",
           "is_correct": false
         },
         {
@@ -264,14 +391,35 @@
       "correct_answer": "B",
       "complete_sentence": "The children sitting behind can't hear you clearly, so you have to speak louder.",
       "complete_translation": "坐在后面的孩子们听不清你说的话，所以你必须说得更大声。",
-      "explanation": "根据听不清可知要说得更大声；此处用比较级 louder。"
+      "explanation": "根据 can't hear you clearly 可知需要说得更大声；speak 后用副词，louder 是比较级形式。"
     },
     {
       "id": 8,
       "question": "It often rains _____ in this area in summer, but it _____ rained last summer.",
       "question_translation": {
         "full": "这个地区夏天经常下大雨，但去年夏天几乎没下雨。",
-        "items": []
+        "items": [
+          {
+            "english": "often",
+            "chinese": "经常"
+          },
+          {
+            "english": "in this area",
+            "chinese": "在这个地区"
+          },
+          {
+            "english": "in summer",
+            "chinese": "在夏天"
+          },
+          {
+            "english": "rain hard",
+            "chinese": "雨下得大；猛烈地下雨"
+          },
+          {
+            "english": "hardly",
+            "chinese": "几乎不"
+          }
+        ]
       },
       "choices": [
         {
@@ -302,14 +450,31 @@
       "correct_answer": "C",
       "complete_sentence": "It often rains hard in this area in summer, but it hardly rained last summer.",
       "complete_translation": "这个地区夏天经常下大雨，但去年夏天几乎没下雨。",
-      "explanation": "hard 可表示雨下得大；hardly 意为“几乎不”，二者意义不同。"
+      "explanation": "hard 作副词可表示“猛烈地；大量地”；hardly 意为“几乎不”，两者意义不同。"
     },
     {
       "id": 9,
       "question": "The hotel is very old. It's one of _____ buildings in the city.",
       "question_translation": {
         "full": "这家酒店非常古老。它是这座城市最古老的建筑之一。",
-        "items": []
+        "items": [
+          {
+            "english": "hotel",
+            "chinese": "酒店"
+          },
+          {
+            "english": "very old",
+            "chinese": "非常古老"
+          },
+          {
+            "english": "one of ...",
+            "chinese": "……之一"
+          },
+          {
+            "english": "buildings in the city",
+            "chinese": "这座城市的建筑"
+          }
+        ]
       },
       "choices": [
         {
@@ -340,9 +505,10 @@
       "correct_answer": "C",
       "complete_sentence": "The hotel is very old. It's one of the oldest buildings in the city.",
       "complete_translation": "这家酒店非常古老。它是这座城市最古老的建筑之一。",
-      "explanation": "结构为 one of + the + 形容词最高级 + 名词复数。"
+      "explanation": "固定结构为 one of + the + 形容词最高级 + 可数名词复数。"
     },
 
+    
     
     {
       "id": 1,
