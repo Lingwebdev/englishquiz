@@ -2,6 +2,1060 @@
   "questions": [
     {
       "id": 1,
+      "question": "(1.7)All the people _____ at the meeting are experts in the field of AI.",
+      "question_translation": {
+        "full": "所有出席会议的人都是人工智能领域的专家。",
+        "items": [
+          {
+            "english": "people",
+            "chinese": "人们"
+          },
+          {
+            "english": "at the meeting",
+            "chinese": "在会议上；出席会议"
+          },
+          {
+            "english": "experts",
+            "chinese": "专家"
+          },
+          {
+            "english": "in the field of AI",
+            "chinese": "在人工智能领域"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "special",
+          "translation": "特别的",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "professional",
+          "translation": "专业的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "important",
+          "translation": "重要的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "present",
+          "translation": "出席的；在场的",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "All the people present at the meeting are experts in the field of AI.",
+      "complete_translation": "所有出席会议的人都是人工智能领域的专家。",
+      "explanation": "present 作后置定语，意为“出席的、在场的”，修饰 people。"
+    },
+    {
+      "id": 2,
+      "question": "(1.8)You can go with us or stay here till the rain stops. It's _____ up to you.",
+      "question_translation": {
+        "full": "你可以和我们一起去，也可以待在这里直到雨停。完全由你决定。",
+        "items": [
+          {
+            "english": "go with us",
+            "chinese": "和我们一起去"
+          },
+          {
+            "english": "till the rain stops",
+            "chinese": "直到雨停"
+          },
+          {
+            "english": "up to you",
+            "chinese": "由你决定"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "luckily",
+          "translation": "幸运地",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "recently",
+          "translation": "最近",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "suddenly",
+          "translation": "突然",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "completely",
+          "translation": "完全地",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "You can go with us or stay here till the rain stops. It's completely up to you.",
+      "complete_translation": "你可以和我们一起去，也可以待在这里直到雨停。完全由你决定。",
+      "explanation": "completely up to you 意为“完全由你决定”。"
+    },
+    {
+      "id": 3,
+      "question": "(2.7)If the coach had to choose between the two, he would say George was _____ choice.",
+      "question_translation": {
+        "full": "如果教练必须在两者之间作选择，他会说乔治是更好的选择。",
+        "items": [
+          {
+            "english": "the coach",
+            "chinese": "教练"
+          },
+          {
+            "english": "choose between the two",
+            "chinese": "在两者之间选择"
+          },
+          {
+            "english": "the better choice",
+            "chinese": "更好的选择"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "better",
+          "translation": "更好的",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "good",
+          "translation": "好的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "the best",
+          "translation": "最好的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "the better",
+          "translation": "两者中更好的",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "If the coach had to choose between the two, he would say George was the better choice.",
+      "complete_translation": "如果教练必须在两者之间作选择，他会说乔治是更好的选择。",
+      "explanation": "两者比较用比较级；表示“两者中较……的”常用 the + 比较级，因此选 the better。"
+    },
+    {
+      "id": 4,
+      "question": "(2.8)We decided not to go fishing because it was snowing _____.",
+      "question_translation": {
+        "full": "我们决定不去钓鱼，因为雪下得很大。",
+        "items": [
+          {
+            "english": "decide not to do",
+            "chinese": "决定不做某事"
+          },
+          {
+            "english": "go fishing",
+            "chinese": "去钓鱼"
+          },
+          {
+            "english": "snow heavily",
+            "chinese": "雪下得很大"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "strongly",
+          "translation": "强烈地",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "hardly",
+          "translation": "几乎不",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "badly",
+          "translation": "严重地；糟糕地",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "heavily",
+          "translation": "大量地；猛烈地",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "We decided not to go fishing because it was snowing heavily.",
+      "complete_translation": "我们决定不去钓鱼，因为雪下得很大。",
+      "explanation": "修饰动词 snow 表示“雪下得大”，用 heavily。"
+    },
+    {
+      "id": 5,
+      "question": "(2.15)You'd better do more exercise if you want to keep _____.",
+      "question_translation": {
+        "full": "如果你想保持健康，最好多锻炼。",
+        "items": [
+          {
+            "english": "You'd better",
+            "chinese": "你最好"
+          },
+          {
+            "english": "do more exercise",
+            "chinese": "多锻炼"
+          },
+          {
+            "english": "keep healthy",
+            "chinese": "保持健康"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "healthy",
+          "translation": "健康的",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "health",
+          "translation": "健康；健康状况",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "unhealthy",
+          "translation": "不健康的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "healthily",
+          "translation": "健康地",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "You'd better do more exercise if you want to keep healthy.",
+      "complete_translation": "如果你想保持健康，最好多锻炼。",
+      "explanation": "keep 作系动词，后接形容词作表语；keep healthy 意为“保持健康”。"
+    },
+    {
+      "id": 6,
+      "question": "(3.7)My parents will be _____ me if I win the swimming contest.",
+      "question_translation": {
+        "full": "如果我赢得游泳比赛，我的父母会为我感到骄傲。",
+        "items": [
+          {
+            "english": "win the swimming contest",
+            "chinese": "赢得游泳比赛"
+          },
+          {
+            "english": "be proud of",
+            "chinese": "为……感到骄傲"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "angry with",
+          "translation": "生……的气",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "tired of",
+          "translation": "厌倦……",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "proud of",
+          "translation": "为……感到骄傲",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "worried about",
+          "translation": "担心……",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "My parents will be proud of me if I win the swimming contest.",
+      "complete_translation": "如果我赢得游泳比赛，我的父母会为我感到骄傲。",
+      "explanation": "be proud of sb. 意为“为某人感到骄傲”。"
+    },
+    {
+      "id": 7,
+      "question": "(3.8)I can't hear the customer _____ with so much noise outside.",
+      "question_translation": {
+        "full": "外面噪声这么大，我听不清顾客说的话。",
+        "items": [
+          {
+            "english": "hear the customer",
+            "chinese": "听见顾客说话"
+          },
+          {
+            "english": "with so much noise",
+            "chinese": "有这么多噪声"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "loudly",
+          "translation": "大声地",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "quickly",
+          "translation": "迅速地",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "slowly",
+          "translation": "缓慢地",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "clearly",
+          "translation": "清楚地",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "I can't hear the customer clearly with so much noise outside.",
+      "complete_translation": "外面噪声这么大，我听不清顾客说的话。",
+      "explanation": "clearly 是副词，修饰 hear，表示“清楚地”。"
+    },
+    {
+      "id": 8,
+      "question": "(4-15)The man drives much _____ than before.",
+      "question_translation": {
+        "full": "这个男人开车比以前小心多了。",
+        "items": [
+          {
+            "english": "drive",
+            "chinese": "开车"
+          },
+          {
+            "english": "much ... than before",
+            "chinese": "比以前……得多"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "carefully",
+          "translation": "小心地",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "more careful",
+          "translation": "更小心的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "careful",
+          "translation": "小心的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "more carefully",
+          "translation": "更小心地",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "The man drives much more carefully than before.",
+      "complete_translation": "这个男人开车比以前小心多了。",
+      "explanation": "修饰动词 drives 要用副词 carefully；比较级为 more carefully，much 可修饰比较级。"
+    },
+    {
+      "id": 9,
+      "question": "(7-9)She spoke _____ to the frightened child.",
+      "question_translation": {
+        "full": "她温柔地对那个受惊的孩子说话。",
+        "items": [
+          {
+            "english": "speak to",
+            "chinese": "对……说话"
+          },
+          {
+            "english": "frightened child",
+            "chinese": "受惊的孩子"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "gently",
+          "translation": "温柔地",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "gentle",
+          "translation": "温柔的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "gentleman",
+          "translation": "绅士；先生",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "gentleness",
+          "translation": "温柔；绅士风度",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "She spoke gently to the frightened child.",
+      "complete_translation": "她温柔地对那个受惊的孩子说话。",
+      "explanation": "修饰动词 spoke 应用副词 gently。"
+    },
+    {
+      "id": 10,
+      "question": "(7-10)The white shirt is not as _____ as the yellow one.",
+      "question_translation": {
+        "full": "这件白衬衫没有那件黄色的便宜。",
+        "items": [
+          {
+            "english": "white shirt",
+            "chinese": "白衬衫"
+          },
+          {
+            "english": "not as ... as",
+            "chinese": "不如……"
+          },
+          {
+            "english": "yellow one",
+            "chinese": "黄色的那件"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "cheap",
+          "translation": "便宜的",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "cheaper",
+          "translation": "更便宜的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "cheapest",
+          "translation": "最便宜的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "the cheapest",
+          "translation": "最便宜的",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "The white shirt is not as cheap as the yellow one.",
+      "complete_translation": "这件白衬衫没有那件黄色的便宜。",
+      "explanation": "not as + 形容词原级 + as 表示“不如……”。"
+    },
+    {
+      "id": 11,
+      "question": "(7-14)The fans cheer us on _____ and I feel more confident to win the game.",
+      "question_translation": {
+        "full": "粉丝们大声地为我们加油，这让我更有信心赢得比赛。",
+        "items": [
+          {
+            "english": "cheer us on",
+            "chinese": "为我们加油"
+          },
+          {
+            "english": "feel more confident",
+            "chinese": "感到更有信心"
+          },
+          {
+            "english": "win the game",
+            "chinese": "赢得比赛"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "politely",
+          "translation": "礼貌地",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "quickly",
+          "translation": "迅速地",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "slowly",
+          "translation": "缓慢地",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "loudly",
+          "translation": "大声地",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "The fans cheer us on loudly and I feel more confident to win the game.",
+      "complete_translation": "粉丝们大声地为我们加油，这让我更有信心赢得比赛。",
+      "explanation": "loudly 是副词，修饰 cheer，表示“大声地”。"
+    },
+    {
+      "id": 12,
+      "question": "(9-9)Ted has just had a car accident. He will probably be _____ in the future.",
+      "question_translation": {
+        "full": "特德刚刚出了车祸。他以后可能会更加小心。",
+        "items": [
+          {
+            "english": "have a car accident",
+            "chinese": "发生车祸"
+          },
+          {
+            "english": "in the future",
+            "chinese": "将来"
+          },
+          {
+            "english": "more careful",
+            "chinese": "更加小心的"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "more careful",
+          "translation": "更加小心的",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "much careful",
+          "translation": "非常小心的（搭配不当）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "so careful",
+          "translation": "如此小心的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "most careful",
+          "translation": "最小心的",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Ted has just had a car accident. He will probably be more careful in the future.",
+      "complete_translation": "特德刚刚出了车祸。他以后可能会更加小心。",
+      "explanation": "由 in the future 和语境可知是与现在相比“更加小心”，用比较级 more careful。"
+    },
+    {
+      "id": 13,
+      "question": "(10-6)As far as I'm concerned, nothing is _____ than family.",
+      "question_translation": {
+        "full": "在我看来，没有什么比家人更重要。",
+        "items": [
+          {
+            "english": "As far as I'm concerned",
+            "chinese": "在我看来；就我而言"
+          },
+          {
+            "english": "nothing ... than",
+            "chinese": "没有什么比……更……"
+          },
+          {
+            "english": "family",
+            "chinese": "家人；家庭"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "important",
+          "translation": "重要的",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "most important",
+          "translation": "最重要的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "more importantly",
+          "translation": "更重要地",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "more important",
+          "translation": "更重要的",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "As far as I'm concerned, nothing is more important than family.",
+      "complete_translation": "在我看来，没有什么比家人更重要。",
+      "explanation": "than 表示比较，important 的比较级是 more important。"
+    },
+    {
+      "id": 14,
+      "question": "(11-4)Drunk driving, which was once a _____ occurrence, is now under control.",
+      "question_translation": {
+        "full": "酒后驾驶曾经是一种频繁发生的现象，现在已得到控制。",
+        "items": [
+          {
+            "english": "drunk driving",
+            "chinese": "酒后驾驶"
+          },
+          {
+            "english": "once",
+            "chinese": "曾经"
+          },
+          {
+            "english": "occurrence",
+            "chinese": "发生的事情；现象"
+          },
+          {
+            "english": "under control",
+            "chinese": "得到控制"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "private",
+          "translation": "私人的",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "frequent",
+          "translation": "频繁的",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "normal",
+          "translation": "正常的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "particular",
+          "translation": "特定的",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "Drunk driving, which was once a frequent occurrence, is now under control.",
+      "complete_translation": "酒后驾驶曾经是一种频繁发生的现象，现在已得到控制。",
+      "explanation": "frequent 意为“频繁的”，符合曾经经常发生的语境。"
+    },
+    {
+      "id": 15,
+      "question": "(12-6)Tony is the best student in the class because he works _____ than the others.",
+      "question_translation": {
+        "full": "托尼是班上最好的学生，因为他比其他人学习更努力。",
+        "items": [
+          {
+            "english": "the best student",
+            "chinese": "最好的学生"
+          },
+          {
+            "english": "work hard",
+            "chinese": "努力学习/工作"
+          },
+          {
+            "english": "than the others",
+            "chinese": "比其他人"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "harder",
+          "translation": "更努力地",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "hardest",
+          "translation": "最努力地",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "hard",
+          "translation": "努力地",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "hardly",
+          "translation": "几乎不",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Tony is the best student in the class because he works harder than the others.",
+      "complete_translation": "托尼是班上最好的学生，因为他比其他人学习更努力。",
+      "explanation": "than the others 表示比较，hard 的比较级是 harder；hardly 意为“几乎不”。"
+    },
+    {
+      "id": 16,
+      "question": "(12-10)_____, she finished the work all by herself.",
+      "question_translation": {
+        "full": "令人惊讶的是，她独自完成了这项工作。",
+        "items": [
+          {
+            "english": "finish the work",
+            "chinese": "完成工作"
+          },
+          {
+            "english": "all by herself",
+            "chinese": "完全靠她自己；独自"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "Surprising",
+          "translation": "令人惊讶的（形容词）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "Surprised",
+          "translation": "感到惊讶的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "Surprise",
+          "translation": "惊讶；使惊讶",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "Surprisingly",
+          "translation": "令人惊讶地",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Surprisingly, she finished the work all by herself.",
+      "complete_translation": "令人惊讶的是，她独自完成了这项工作。",
+      "explanation": "句子需要副词作评注性状语，修饰整个句子，因此用 Surprisingly。"
+    },
+    {
+      "id": 17,
+      "question": "(13-3)Children are _____ to be educated to respect the old from early childhood.",
+      "question_translation": {
+        "full": "孩子们应该从幼年时期就接受尊敬老人的教育。",
+        "items": [
+          {
+            "english": "be supposed to do",
+            "chinese": "应该做……"
+          },
+          {
+            "english": "respect the old",
+            "chinese": "尊敬老人"
+          },
+          {
+            "english": "from early childhood",
+            "chinese": "从幼年时期起"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "supposed",
+          "translation": "应该",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "addicted",
+          "translation": "上瘾的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "bound",
+          "translation": "一定的；必然的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "anxious",
+          "translation": "焦虑的",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Children are supposed to be educated to respect the old from early childhood.",
+      "complete_translation": "孩子们应该从幼年时期就接受尊敬老人的教育。",
+      "explanation": "be supposed to do 意为“应该做……”。"
+    },
+    {
+      "id": 18,
+      "question": "(13-10)Who is _____ of you three?",
+      "question_translation": {
+        "full": "你们三个人中谁年龄最大？",
+        "items": [
+          {
+            "english": "of you three",
+            "chinese": "在你们三个人当中"
+          },
+          {
+            "english": "the oldest",
+            "chinese": "年龄最大的"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "older",
+          "translation": "年龄较大的",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "oldest",
+          "translation": "年龄最大的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "the older",
+          "translation": "两者中年龄较大的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "the oldest",
+          "translation": "三者中年龄最大的",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Who is the oldest of you three?",
+      "complete_translation": "你们三个人中谁年龄最大？",
+      "explanation": "三者或三者以上比较用最高级，形容词最高级前通常加 the。"
+    },
+    {
+      "id": 19,
+      "question": "(14-10)The kids were _____ about the _____ discovery.",
+      "question_translation": {
+        "full": "孩子们对这个令人兴奋的发现感到兴奋。",
+        "items": [
+          {
+            "english": "be excited about",
+            "chinese": "对……感到兴奋"
+          },
+          {
+            "english": "discovery",
+            "chinese": "发现"
+          },
+          {
+            "english": "exciting",
+            "chinese": "令人兴奋的"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "exciting; exciting",
+          "translation": "令人兴奋的；令人兴奋的",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "excited; excited",
+          "translation": "感到兴奋的；感到兴奋的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "exciting; excited",
+          "translation": "令人兴奋的；感到兴奋的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "excited; exciting",
+          "translation": "感到兴奋的；令人兴奋的",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "The kids were excited about the exciting discovery.",
+      "complete_translation": "孩子们对这个令人兴奋的发现感到兴奋。",
+      "explanation": "excited 描述人的感受；exciting 描述引起兴奋的事物。"
+    },
+    {
+      "id": 20,
+      "question": "(15-3)You can choose to major in English or Chinese. It's _____ up to you.",
+      "question_translation": {
+        "full": "你可以选择主修英语或汉语。完全由你决定。",
+        "items": [
+          {
+            "english": "choose to major in",
+            "chinese": "选择主修……"
+          },
+          {
+            "english": "English or Chinese",
+            "chinese": "英语或汉语"
+          },
+          {
+            "english": "up to you",
+            "chinese": "由你决定"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "clearly",
+          "translation": "清楚地",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "probably",
+          "translation": "可能地",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "especially",
+          "translation": "尤其；特别",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "completely",
+          "translation": "完全地",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "You can choose to major in English or Chinese. It's completely up to you.",
+      "complete_translation": "你可以选择主修英语或汉语。完全由你决定。",
+      "explanation": "completely up to you 意为“完全由你决定”。"
+    },
+    {
+      "id": 21,
+      "question": "(15-12)I feel _____ to hear the bad news.",
+      "question_translation": {
+        "full": "听到这个坏消息，我感到难过。",
+        "items": [
+          {
+            "english": "feel sorry",
+            "chinese": "感到难过/遗憾"
+          },
+          {
+            "english": "hear the bad news",
+            "chinese": "听到坏消息"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "sorry",
+          "translation": "难过的；遗憾的",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "relaxing",
+          "translation": "令人放松的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "friendly",
+          "translation": "友好的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "happy",
+          "translation": "高兴的",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "I feel sorry to hear the bad news.",
+      "complete_translation": "听到这个坏消息，我感到难过。",
+      "explanation": "feel 后接形容词作表语；feel sorry to hear... 是常见表达。"
+    },
+
+
+    
+    {
+      "id": 1,
       "question": "You have to be _____ and wait until I finish my work.",
       "question_translation": {
         "full": "你必须有耐心，等我完成工作。",
