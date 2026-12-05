@@ -2,6 +2,767 @@
   "questions": [
     {
       "id": 1,
+      "question": "Thank you so much for your help. I _____ it alone.",
+      "question_translation": {
+        "full": "我非常感谢你的帮助。没有你的帮助，我自己不可能完成。",
+        "items": [
+          {
+            "english": "thank you for",
+            "chinese": "因……感谢"
+          },
+          {
+            "english": "so much",
+            "chinese": "非常"
+          },
+          {
+            "english": "do it alone",
+            "chinese": "独自完成"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "couldn't have done",
+          "translation": "本不可能完成",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "mustn't have done",
+          "translation": "一定没有完成",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "needn't have done",
+          "translation": "本来不必完成",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "might have done",
+          "translation": "可能已经完成",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "I couldn't have done it alone.",
+      "complete_translation": "没有你的帮助，我自己不可能完成。",
+      "explanation": "couldn't have done 表示对过去情况的否定推测。"
+    },
+    {
+      "id": 2,
+      "question": "What a pity! Considering his ability and experience, he _____ better.",
+      "question_translation": {
+        "full": "真遗憾！考虑到他的能力和经验，他本来可能做得更好。",
+        "items": [
+          {
+            "english": "What a pity",
+            "chinese": "真遗憾"
+          },
+          {
+            "english": "considering",
+            "chinese": "考虑到"
+          },
+          {
+            "english": "ability and experience",
+            "chinese": "能力和经验"
+          },
+          {
+            "english": "do better",
+            "chinese": "做得更好"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "might have done",
+          "translation": "本来可能做得更好",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "must have done",
+          "translation": "一定做得更好",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "needn't have done",
+          "translation": "本来不必做得更好",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "couldn't have done",
+          "translation": "不可能做得更好",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "What a pity! Considering his ability and experience, he might have done better.",
+      "complete_translation": "真遗憾！考虑到他的能力和经验，他本来可能做得更好。",
+      "explanation": "might have done 表示过去可能发生的情况。"
+    },
+    {
+      "id": 3,
+      "question": "—Must I go there now?\n—No, you _____.",
+      "question_translation": {
+        "full": "——我现在必须去那里吗？——不，你不必。",
+        "items": [
+          {
+            "english": "Must I...?",
+            "chinese": "我必须……吗"
+          },
+          {
+            "english": "go there",
+            "chinese": "去那里"
+          },
+          {
+            "english": "needn't",
+            "chinese": "不必"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "mustn't",
+          "translation": "禁止",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "must",
+          "translation": "必须",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "need",
+          "translation": "需要",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "needn't",
+          "translation": "不必",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "—Must I go there now? —No, you needn't.",
+      "complete_translation": "——我现在必须去那里吗？——不，你不必。",
+      "explanation": "Must I...? 的否定回答可用 No, you needn't.。"
+    },
+    {
+      "id": 4,
+      "question": "John failed to pass the exam. He _____ hard.",
+      "question_translation": {
+        "full": "约翰考试没及格。他本应该努力学习。",
+        "items": [
+          {
+            "english": "fail to pass the exam",
+            "chinese": "考试未通过"
+          },
+          {
+            "english": "work hard",
+            "chinese": "努力学习"
+          },
+          {
+            "english": "should have done",
+            "chinese": "本应该做"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "will have worked",
+          "translation": "将会已经努力学习",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "must have worked",
+          "translation": "一定已经努力学习",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "should have worked",
+          "translation": "本应该努力学习",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "needn't have worked",
+          "translation": "本来不必努力学习",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "John failed to pass the exam. He should have worked hard.",
+      "complete_translation": "约翰考试没及格。他本应该努力学习。",
+      "explanation": "should have done 表示过去本应该做却没有做。"
+    },
+    {
+      "id": 5,
+      "question": "If you _____ go, at least wait until the storm is over.",
+      "question_translation": {
+        "full": "如果你必须走，至少等到暴风雨结束。",
+        "items": [
+          {
+            "english": "at least",
+            "chinese": "至少"
+          },
+          {
+            "english": "wait until",
+            "chinese": "等到"
+          },
+          {
+            "english": "the storm is over",
+            "chinese": "暴风雨结束"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "can",
+          "translation": "可以",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "may",
+          "translation": "也许",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "must",
+          "translation": "必须",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "will",
+          "translation": "将会",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "If you must go, at least wait until the storm is over.",
+      "complete_translation": "如果你必须走，至少等到暴风雨结束。",
+      "explanation": "must 在此表示“必须”。"
+    },
+    {
+      "id": 6,
+      "question": "Warm sunshine _____ the coming of spring.",
+      "question_translation": {
+        "full": "温暖的阳光预示着春天的到来。",
+        "items": [
+          {
+            "english": "warm sunshine",
+            "chinese": "温暖的阳光"
+          },
+          {
+            "english": "the coming of spring",
+            "chinese": "春天的到来"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "instructs",
+          "translation": "指导",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "links",
+          "translation": "连接",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "combines",
+          "translation": "结合",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "announces",
+          "translation": "宣告；预示",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Warm sunshine announces the coming of spring.",
+      "complete_translation": "温暖的阳光预示着春天的到来。",
+      "explanation": "announce 可表示“宣告、预示”。"
+    },
+    {
+      "id": 7,
+      "question": "Jenny _____ an hour in cleaning the classroom.",
+      "question_translation": {
+        "full": "珍妮花了一个小时打扫教室。",
+        "items": [
+          {
+            "english": "spend time doing",
+            "chinese": "花时间做某事"
+          },
+          {
+            "english": "an hour",
+            "chinese": "一个小时"
+          },
+          {
+            "english": "clean the classroom",
+            "chinese": "打扫教室"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "took",
+          "translation": "花费（时间）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "cost",
+          "translation": "花费（金钱，主语通常是物）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "paid",
+          "translation": "支付",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "spent",
+          "translation": "花费",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Jenny spent an hour in cleaning the classroom.",
+      "complete_translation": "珍妮花了一个小时打扫教室。",
+      "explanation": "spend + 时间 + (in) doing sth. 表示花时间做某事。"
+    },
+    {
+      "id": 8,
+      "question": "Mary _____ earlier. The train left a minute ago.",
+      "question_translation": {
+        "full": "玛丽本应该早点来。火车一分钟前开走了。",
+        "items": [
+          {
+            "english": "earlier",
+            "chinese": "更早"
+          },
+          {
+            "english": "The train left",
+            "chinese": "火车开走了"
+          },
+          {
+            "english": "a minute ago",
+            "chinese": "一分钟前"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "should have come",
+          "translation": "本应该来",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "may come",
+          "translation": "可能来",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "have come",
+          "translation": "已经来",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "would come",
+          "translation": "会来",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Mary should have come earlier. The train left a minute ago.",
+      "complete_translation": "玛丽本应该早点来。火车一分钟前开走了。",
+      "explanation": "should have done 表示过去本应该做却没有做。"
+    },
+    {
+      "id": 9,
+      "question": "My parents never remember my phone number, and they always _____ look it up.",
+      "question_translation": {
+        "full": "我父母从来记不住我的电话号码，所以总是得查一下。",
+        "items": [
+          {
+            "english": "never remember",
+            "chinese": "从来记不住"
+          },
+          {
+            "english": "phone number",
+            "chinese": "电话号码"
+          },
+          {
+            "english": "look it up",
+            "chinese": "查一下"
+          },
+          {
+            "english": "have to",
+            "chinese": "不得不"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "had to",
+          "translation": "过去不得不",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "can",
+          "translation": "能够",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "should",
+          "translation": "应该",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "have to",
+          "translation": "不得不",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "My parents never remember my phone number, and they always have to look it up.",
+      "complete_translation": "我父母从来记不住我的电话号码，所以总是得查一下。",
+      "explanation": "一般现在时 they 后用 have to。"
+    },
+    {
+      "id": 10,
+      "question": "I've ordered some pizza, so we _____ worry about cooking when we get home.",
+      "question_translation": {
+        "full": "我已经点了披萨，所以到家后我们不必担心做饭。",
+        "items": [
+          {
+            "english": "order some pizza",
+            "chinese": "点披萨"
+          },
+          {
+            "english": "worry about",
+            "chinese": "担心"
+          },
+          {
+            "english": "when we get home",
+            "chinese": "到家时"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "can't",
+          "translation": "不能",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "dare not",
+          "translation": "不敢",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "needn't",
+          "translation": "不必",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "may not",
+          "translation": "可能不",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "I've ordered some pizza, so we needn't worry about cooking when we get home.",
+      "complete_translation": "我已经点了披萨，所以到家后我们不必担心做饭。",
+      "explanation": "needn't 表示“不必”。"
+    },
+    {
+      "id": 11,
+      "question": "I didn't hear the phone. I _____ asleep when you called.",
+      "question_translation": {
+        "full": "我没有听到电话。你打电话时我一定已经睡着了。",
+        "items": [
+          {
+            "english": "hear the phone",
+            "chinese": "听到电话"
+          },
+          {
+            "english": "when you called",
+            "chinese": "你打电话时"
+          },
+          {
+            "english": "be asleep",
+            "chinese": "睡着"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "must be",
+          "translation": "现在一定是",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "should be",
+          "translation": "现在应该是",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "must have been",
+          "translation": "过去一定是",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "should have been",
+          "translation": "过去本应该是",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "I didn't hear the phone. I must have been asleep when you called.",
+      "complete_translation": "我没有听到电话。你打电话时我一定已经睡着了。",
+      "explanation": "must have done 表示对过去的肯定推测。"
+    },
+    {
+      "id": 12,
+      "question": "—I paid him 200 yuan for the sneakers.\n—Oh, he charged you too much. You _____ them with half the money.",
+      "question_translation": {
+        "full": "——我花200元买了运动鞋。——他收你太贵了，你本来花一半的钱就能买到。",
+        "items": [
+          {
+            "english": "pay ... for",
+            "chinese": "为……支付"
+          },
+          {
+            "english": "charge sb. too much",
+            "chinese": "向某人收费太高"
+          },
+          {
+            "english": "with half the money",
+            "chinese": "用一半的钱"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "could have bought",
+          "translation": "本来可以买到",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "needn't have bought",
+          "translation": "本来不必买",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "must have bought",
+          "translation": "一定买了",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "wouldn't have bought",
+          "translation": "不会买",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "You could have bought them with half the money.",
+      "complete_translation": "你本来花一半的钱就能买到它们。",
+      "explanation": "could have done 表示过去本来能够做某事。"
+    },
+    {
+      "id": 13,
+      "question": "—Write to me when you arrive in Beijing.\n—Yes, _____.",
+      "question_translation": {
+        "full": "——你到北京时给我写信。——好的，我会的。",
+        "items": [
+          {
+            "english": "write to me",
+            "chinese": "给我写信"
+          },
+          {
+            "english": "arrive in Beijing",
+            "chinese": "到达北京"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "I must",
+          "translation": "我必须",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "I should",
+          "translation": "我应该",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "I will",
+          "translation": "我会的",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "I can",
+          "translation": "我能",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "—Write to me when you arrive in Beijing. —Yes, I will.",
+      "complete_translation": "——你到北京时给我写信。——好的，我会的。",
+      "explanation": "I will 用于回应请求，表示会照做。"
+    },
+    {
+      "id": 14,
+      "question": "_____ you succeed!",
+      "question_translation": {
+        "full": "祝你成功！",
+        "items": [
+          {
+            "english": "succeed",
+            "chinese": "成功"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "Can",
+          "translation": "能",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "May",
+          "translation": "愿；祝",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "Must",
+          "translation": "必须",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "Will",
+          "translation": "将会",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "May you succeed!",
+      "complete_translation": "祝你成功！",
+      "explanation": "May you succeed! 是表示祝愿的句式。"
+    },
+    {
+      "id": 15,
+      "question": "—Must I finish my homework today, Mum?\n—No, you _____.",
+      "question_translation": {
+        "full": "——妈妈，我今天必须完成作业吗？——不，你不必。",
+        "items": [
+          {
+            "english": "finish my homework",
+            "chinese": "完成作业"
+          },
+          {
+            "english": "today",
+            "chinese": "今天"
+          },
+          {
+            "english": "Must I...?",
+            "chinese": "我必须……吗"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "mustn't",
+          "translation": "禁止",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "can't",
+          "translation": "不能",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "shouldn't",
+          "translation": "不应该",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "don't have to",
+          "translation": "不必",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "—Must I finish my homework today, Mum? —No, you don't have to.",
+      "complete_translation": "——妈妈，我今天必须完成作业吗？——不，你不必。",
+      "explanation": "No, you don't have to. 表示“不必”。"
+    },
+
+
+
+    
+    {
+      "id": 1,
       "question": "(1.7)All the people _____ at the meeting are experts in the field of AI.",
       "question_translation": {
         "full": "所有出席会议的人都是人工智能领域的专家。",
