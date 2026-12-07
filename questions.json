@@ -1,6 +1,707 @@
 {
   "questions": [
     {
+      "id": 61,
+      "question": "I'd like to be a teacher because it's an important and interesting _____.",
+      "question_translation": {
+        "full": "我想成为一名教师，因为这是一份重要而有趣的工作。",
+        "items": [
+          {
+            "english": "important and interesting",
+            "chinese": "重要而有趣的"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "job",
+          "translation": "工作",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "unit",
+          "translation": "单元",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "visit",
+          "translation": "参观；访问",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "lesson",
+          "translation": "课；课程",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "I'd like to be a teacher because it's an important and interesting job.",
+      "complete_translation": "我想成为一名教师，因为这是一份重要而有趣的工作。",
+      "explanation": "job 指工作。"
+    },
+    {
+      "id": 62,
+      "question": "The mother _____ opens the door, because her child is sleeping.",
+      "question_translation": {
+        "full": "因为孩子正在睡觉，母亲轻轻地打开门。",
+        "items": [
+          {
+            "english": "opens the door",
+            "chinese": "打开门"
+          },
+          {
+            "english": "is sleeping",
+            "chinese": "正在睡觉"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "loudly",
+          "translation": "大声地",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "quietly",
+          "translation": "轻轻地；安静地",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "quickly",
+          "translation": "迅速地",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "suddenly",
+          "translation": "突然地",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "The mother quietly opens the door, because her child is sleeping.",
+      "complete_translation": "因为孩子正在睡觉，母亲轻轻地打开门。",
+      "explanation": "quietly 符合孩子正在睡觉的语境。"
+    },
+    {
+      "id": 63,
+      "question": "When I met with difficulties, my friend _____ me to stay positive.",
+      "question_translation": {
+        "full": "当我遇到困难时，朋友告诉我要保持积极。",
+        "items": [
+          {
+            "english": "meet with difficulties",
+            "chinese": "遇到困难"
+          },
+          {
+            "english": "stay positive",
+            "chinese": "保持积极"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "said",
+          "translation": "说",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "spoke",
+          "translation": "说话",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "told",
+          "translation": "告诉",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "talked",
+          "translation": "交谈",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "When I met with difficulties, my friend told me to stay positive.",
+      "complete_translation": "当我遇到困难时，朋友告诉我要保持积极。",
+      "explanation": "tell sb. to do sth. 意为“告诉某人做某事”。"
+    },
+    {
+      "id": 64,
+      "question": "Every year, our school holds an art festival _____ students' creative works.",
+      "question_translation": {
+        "full": "每年，学校都会举办艺术节来展示学生的创意作品。",
+        "items": [
+          {
+            "english": "every year",
+            "chinese": "每年"
+          },
+          {
+            "english": "creative works",
+            "chinese": "创意作品"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "show",
+          "translation": "展示",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "to show",
+          "translation": "为了展示",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "shows",
+          "translation": "展示（第三人称单数）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "showed",
+          "translation": "展示（过去式）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "Every year, our school holds an art festival to show students' creative works.",
+      "complete_translation": "每年，学校都会举办艺术节来展示学生的创意作品。",
+      "explanation": "不定式 to show 作目的状语。"
+    },
+    {
+      "id": 65,
+      "question": "The sports meeting _____ successfully last month.",
+      "question_translation": {
+        "full": "运动会上个月成功举行了。",
+        "items": [
+          {
+            "english": "sports meeting",
+            "chinese": "运动会"
+          },
+          {
+            "english": "last month",
+            "chinese": "上个月"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "are held",
+          "translation": "被举行（现在时复数）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "held",
+          "translation": "举行（过去式）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "was held",
+          "translation": "被举行（过去时单数）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "were held",
+          "translation": "被举行（过去时复数）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "The sports meeting was held successfully last month.",
+      "complete_translation": "运动会上个月成功举行了。",
+      "explanation": "sports meeting 为单数，且用被动语态；last month 表示过去。"
+    },
+    {
+      "id": 66,
+      "question": "—_____ is the movie Ne Zha 2?\n—It's really amazing.",
+      "question_translation": {
+        "full": "——《哪吒2》这部电影怎么样？——真的很精彩。",
+        "items": [
+          {
+            "english": "movie",
+            "chinese": "电影"
+          },
+          {
+            "english": "amazing",
+            "chinese": "精彩的；令人惊叹的"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "How",
+          "translation": "怎么样",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "What",
+          "translation": "什么",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "When",
+          "translation": "什么时候",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "Where",
+          "translation": "在哪里",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "—How is the movie Ne Zha 2? —It's really amazing.",
+      "complete_translation": "——《哪吒2》这部电影怎么样？——真的很精彩。",
+      "explanation": "询问评价用 How is...?。"
+    },
+    {
+      "id": 67,
+      "question": "—_____ will it take to finish the project?\n—Maybe two days.",
+      "question_translation": {
+        "full": "——完成这个项目需要多长时间？——可能需要两天。",
+        "items": [
+          {
+            "english": "finish the project",
+            "chinese": "完成项目"
+          },
+          {
+            "english": "Maybe",
+            "chinese": "可能；也许"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "How much",
+          "translation": "多少",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "How far",
+          "translation": "多远",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "How long",
+          "translation": "多长时间",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "How often",
+          "translation": "多久一次",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "—How long will it take to finish the project? —Maybe two days.",
+      "complete_translation": "——完成这个项目需要多长时间？——可能需要两天。",
+      "explanation": "询问所需时间用 How long will it take...?。"
+    },
+    {
+      "id": 68,
+      "question": "My father said I should solve problems by _____.",
+      "question_translation": {
+        "full": "父亲说我应该独立解决问题。",
+        "items": [
+          {
+            "english": "solve problems",
+            "chinese": "解决问题"
+          },
+          {
+            "english": "by oneself",
+            "chinese": "独自；靠自己"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "me",
+          "translation": "我（宾格）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "myself",
+          "translation": "我自己",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "I",
+          "translation": "我（主格）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "mine",
+          "translation": "我的；我的东西",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "My father said I should solve problems by myself.",
+      "complete_translation": "父亲说我应该独立解决问题。",
+      "explanation": "by oneself 意为“独自；靠自己”。"
+    },
+    {
+      "id": 69,
+      "question": "The professor will give a speech, _____ will take place in the school library.",
+      "question_translation": {
+        "full": "教授将发表演讲，演讲将在学校图书馆举行。",
+        "items": [
+          {
+            "english": "give a speech",
+            "chinese": "发表演讲"
+          },
+          {
+            "english": "take place",
+            "chinese": "举行；发生"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "where",
+          "translation": "在哪里",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "which",
+          "translation": "哪一个；……的",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "when",
+          "translation": "什么时候",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "what",
+          "translation": "什么",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "The professor will give a speech, which will take place in the school library.",
+      "complete_translation": "教授将发表演讲，演讲将在学校图书馆举行。",
+      "explanation": "which 引导非限制性定语从句，指代 a speech。"
+    },
+    {
+      "id": 70,
+      "question": "We should learn to _____ ourselves when our parents are away.",
+      "question_translation": {
+        "full": "父母不在时，我们应该学会照顾自己。",
+        "items": [
+          {
+            "english": "when ... are away",
+            "chinese": "当……不在时"
+          },
+          {
+            "english": "look after oneself",
+            "chinese": "照顾自己"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "look at",
+          "translation": "看",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "look for",
+          "translation": "寻找",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "look after",
+          "translation": "照顾",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "look over",
+          "translation": "检查",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "We should learn to look after ourselves when our parents are away.",
+      "complete_translation": "父母不在时，我们应该学会照顾自己。",
+      "explanation": "look after 意为“照顾”。"
+    },
+    {
+      "id": 71,
+      "question": "My sister, _____ is a volunteer, often helps the elderly in the community.",
+      "question_translation": {
+        "full": "我姐姐是一名志愿者，她经常帮助社区里的老人。",
+        "items": [
+          {
+            "english": "volunteer",
+            "chinese": "志愿者"
+          },
+          {
+            "english": "the elderly",
+            "chinese": "老年人"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "who",
+          "translation": "指人，作主语",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "whom",
+          "translation": "指人，作宾语",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "which",
+          "translation": "指物",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "that",
+          "translation": "指人或物（限制性从句）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "My sister, who is a volunteer, often helps the elderly in the community.",
+      "complete_translation": "我姐姐是一名志愿者，她经常帮助社区里的老人。",
+      "explanation": "非限制性定语从句中指人且作主语用 who。"
+    },
+    {
+      "id": 72,
+      "question": "The new museum will be open to the public _____.",
+      "question_translation": {
+        "full": "新博物馆将于明年向公众开放。",
+        "items": [
+          {
+            "english": "be open to the public",
+            "chinese": "向公众开放"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "next year",
+          "translation": "明年",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "last year",
+          "translation": "去年",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "the year before",
+          "translation": "前一年",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "year by year",
+          "translation": "逐年",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "The new museum will be open to the public next year.",
+      "complete_translation": "新博物馆将于明年向公众开放。",
+      "explanation": "will be 与 next year 表示将来。"
+    },
+    {
+      "id": 73,
+      "question": "Everyone has his or her own _____. Nobody is _____.",
+      "question_translation": {
+        "full": "每个人都有自己的……。没有人是完美的。",
+        "items": [
+          {
+            "english": "his or her own",
+            "chinese": "他/她自己的"
+          },
+          {
+            "english": "Nobody is perfect",
+            "chinese": "没有人是完美的"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "common",
+          "translation": "共同的；常见的",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "ordinary",
+          "translation": "普通的",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "normal",
+          "translation": "正常的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "perfect",
+          "translation": "完美的",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Everyone has his or her own _____. Nobody is perfect.",
+      "complete_translation": "每个人都有自己的……。没有人是完美的。",
+      "explanation": "第二句应为 perfect。题目第一处空缺似乎缺少选项或上下文，按原文保留。"
+    },
+    {
+      "id": 74,
+      "question": "Write down the task on your to-do list _____ you will forget it.",
+      "question_translation": {
+        "full": "把任务写在待办清单上，否则你会忘记。",
+        "items": [
+          {
+            "english": "write down",
+            "chinese": "写下"
+          },
+          {
+            "english": "to-do list",
+            "chinese": "待办清单"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "or",
+          "translation": "否则；或者",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "and",
+          "translation": "并且",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "but",
+          "translation": "但是",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "so",
+          "translation": "所以",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Write down the task on your to-do list or you will forget it.",
+      "complete_translation": "把任务写在待办清单上，否则你会忘记。",
+      "explanation": "or 在此表示“否则”。"
+    },
+    {
+      "id": 75,
+      "question": "Some students find _____ harder to translate Chinese into English.",
+      "question_translation": {
+        "full": "一些学生觉得把中文翻译成英文更难。",
+        "items": [
+          {
+            "english": "translate A into B",
+            "chinese": "把A翻译成B"
+          },
+          {
+            "english": "find it + adj. + to do",
+            "chinese": "觉得做某事……"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "it",
+          "translation": "形式宾语",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "that",
+          "translation": "那个；引导从句",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "this",
+          "translation": "这个",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "/",
+          "translation": "不填",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Some students find it harder to translate Chinese into English.",
+      "complete_translation": "一些学生觉得把中文翻译成英文更难。",
+      "explanation": "find it + 形容词 + to do 中，it 作形式宾语。"
+    },
+
+
+
+    
+    {
       "id": 1,
       "question": "Thank you so much for your help. I _____ it alone.",
       "question_translation": {
