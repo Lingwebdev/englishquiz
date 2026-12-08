@@ -1,6 +1,365 @@
 {
   "questions": [
     {
+      "id": 1,
+      "question": "My grandfather ______ a walk every day. He keeps in good health.",
+      "question_translation": {
+        "full": "我祖父每天散步。他身体很健康。",
+        "items": [
+          {
+            "english": "take a walk",
+            "chinese": "散步"
+          },
+          {
+            "english": "every day",
+            "chinese": "每天"
+          },
+          {
+            "english": "keep in good health",
+            "chinese": "保持健康"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "takes",
+          "translation": "散步（第三人称单数）",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "take",
+          "translation": "散步（原形）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "taking",
+          "translation": "散步（现在分词）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "to take",
+          "translation": "散步（不定式）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "My grandfather takes a walk every day. He keeps in good health.",
+      "complete_translation": "我祖父每天散步。他身体很健康。",
+      "explanation": "一般现在时表示习惯；第三人称单数用 takes。"
+    },
+    {
+      "id": 2,
+      "question": "He ______ the game every time we play it.",
+      "question_translation": {
+        "full": "每次我们玩这个游戏，他都赢。",
+        "items": [
+          {
+            "english": "every time",
+            "chinese": "每次"
+          },
+          {
+            "english": "play the game",
+            "chinese": "玩这个游戏"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "wins",
+          "translation": "赢（第三人称单数）",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "won",
+          "translation": "赢（过去式）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "will win",
+          "translation": "将会赢",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "has won",
+          "translation": "已经赢了",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "He wins the game every time we play it.",
+      "complete_translation": "每次我们玩这个游戏，他都赢。",
+      "explanation": "every time 表示反复发生，使用一般现在时；He 用 wins。"
+    },
+    {
+      "id": 3,
+      "question": "My friend and I ______ a walk together yesterday.",
+      "question_translation": {
+        "full": "昨天我和朋友一起散步了。",
+        "items": [
+          {
+            "english": "my friend and I",
+            "chinese": "我和我的朋友"
+          },
+          {
+            "english": "take a walk",
+            "chinese": "散步"
+          },
+          {
+            "english": "together",
+            "chinese": "一起"
+          },
+          {
+            "english": "yesterday",
+            "chinese": "昨天"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "takes",
+          "translation": "散步（第三人称单数）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "took",
+          "translation": "散步（过去式）",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "take",
+          "translation": "散步（原形）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "are taking",
+          "translation": "正在散步",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "My friend and I took a walk together yesterday.",
+      "complete_translation": "昨天我和朋友一起散步了。",
+      "explanation": "yesterday 表示过去，使用一般过去时 took。"
+    },
+    {
+      "id": 4,
+      "question": "The weather forecast says it ______ tomorrow.",
+      "question_translation": {
+        "full": "天气预报说明天要下雨。",
+        "items": [
+          {
+            "english": "weather forecast",
+            "chinese": "天气预报"
+          },
+          {
+            "english": "tomorrow",
+            "chinese": "明天"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "is going to rain",
+          "translation": "将要下雨",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "rains",
+          "translation": "下雨（一般现在时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "rain",
+          "translation": "下雨（原形）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "is to rain",
+          "translation": "将要下雨（正式安排）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "The weather forecast says it is going to rain tomorrow.",
+      "complete_translation": "天气预报说明天要下雨。",
+      "explanation": "tomorrow 和天气预报语境表示将来的预测，用 is going to rain。"
+    },
+    {
+      "id": 5,
+      "question": "(2-10)He'll give you a telephone call as soon as he ______ home.",
+      "question_translation": {
+        "full": "他一到家就会给你打电话。",
+        "items": [
+          {
+            "english": "give you a telephone call",
+            "chinese": "给你打电话"
+          },
+          {
+            "english": "as soon as",
+            "chinese": "一……就……"
+          },
+          {
+            "english": "get home",
+            "chinese": "到家"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "get",
+          "translation": "到（原形）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "got",
+          "translation": "到（过去式）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "gets",
+          "translation": "到（第三人称单数）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "will get",
+          "translation": "将到",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "He'll give you a telephone call as soon as he gets home.",
+      "complete_translation": "他一到家就会给你打电话。",
+      "explanation": "as soon as 引导时间状语从句时，表示将来用一般现在时；he 用 gets。"
+    },
+    {
+      "id": 6,
+      "question": "(2-12)He ______ have lunch at school every day.",
+      "question_translation": {
+        "full": "他每天不在学校吃午饭。",
+        "items": [
+          {
+            "english": "have lunch",
+            "chinese": "吃午饭"
+          },
+          {
+            "english": "at school",
+            "chinese": "在学校"
+          },
+          {
+            "english": "every day",
+            "chinese": "每天"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "doesn't",
+          "translation": "不（第三人称单数助动词）",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "don't",
+          "translation": "不（非第三人称单数助动词）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "not",
+          "translation": "不（不能单独作助动词）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "didn't",
+          "translation": "不（一般过去时）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "He doesn't have lunch at school every day.",
+      "complete_translation": "他每天不在学校吃午饭。",
+      "explanation": "一般现在时否定句中 he 用 doesn't，后接动词原形 have。"
+    },
+    {
+      "id": 7,
+      "question": "(5-4)My father likes ______ TV. He ______ TV every day.",
+      "question_translation": {
+        "full": "我父亲喜欢看电视。他每天看电视。",
+        "items": [
+          {
+            "english": "like doing sth.",
+            "chinese": "喜欢做某事"
+          },
+          {
+            "english": "watch TV",
+            "chinese": "看电视"
+          },
+          {
+            "english": "every day",
+            "chinese": "每天"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "watching; watches",
+          "translation": "看（动名词）；看（第三人称单数）",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "watch; watches",
+          "translation": "看（原形）；看（第三人称单数）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "to watch; is watching",
+          "translation": "看（不定式）；正在看",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "watching; watching",
+          "translation": "看（动名词）；看（现在分词）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "My father likes watching TV. He watches TV every day.",
+      "complete_translation": "我父亲喜欢看电视。他每天看电视。",
+      "explanation": "like 后可接 watching；every day 表示习惯，He 用 watches。"
+    },
+
+
+
+
+
+    
+    {
       "id": 61,
       "question": "I'd like to be a teacher because it's an important and interesting _____.",
       "question_translation": {
