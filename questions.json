@@ -1820,6 +1820,562 @@
 
 
 
+
+    {
+      "id": 1,
+      "question": "(1-15). The app can ______ Chinese into French.",
+      "question_translation": {
+        "full": "应用程序可以把中文翻译成法语。",
+        "items": [
+          {
+            "english": "Chinese into French",
+            "chinese": "把中文翻译成法语"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "translate",
+          "translation": "翻译",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "transform",
+          "translation": "转变",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "transmit",
+          "translation": "传送",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "transport",
+          "translation": "运输",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "The app can translate Chinese into French.",
+      "complete_translation": "应用程序可以把中文翻译成法语。",
+      "explanation": "translate ... into ... 意为“把……翻译成……”。"
+    },
+    {
+      "id": 2,
+      "question": "(2-9). —Must I hand in my paper now?\n—No, you ______. But you'd better finish it by the end of June.",
+      "question_translation": {
+        "full": "——我现在必须交论文吗？——不必。不过你最好在六月底前完成。",
+        "items": [
+          {
+            "english": "hand in my paper",
+            "chinese": "交论文"
+          },
+          {
+            "english": "by the end of June",
+            "chinese": "在六月底前"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "mustn't",
+          "translation": "禁止",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "must",
+          "translation": "必须",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "needn't",
+          "translation": "不必",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "can't",
+          "translation": "不能",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "—Must I hand in my paper now? —No, you needn't. But you'd better finish it by the end of June.",
+      "complete_translation": "——我现在必须交论文吗？——不必。不过你最好在六月底前完成。",
+      "explanation": "Must I...? 的否定回答表示“不必”用 No, you needn't。"
+    },
+    {
+      "id": 3,
+      "question": "(4-8). Don't worry. The meeting won't ______ too much of your time.",
+      "question_translation": {
+        "full": "别担心。会议不会占用你太多时间。",
+        "items": [
+          {
+            "english": "take up time",
+            "chinese": "占用时间"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "take up",
+          "translation": "占用",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "take on",
+          "translation": "承担；雇用",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "take off",
+          "translation": "脱下；起飞",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "take in",
+          "translation": "理解；吸收",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Don't worry. The meeting won't take up too much of your time.",
+      "complete_translation": "别担心。会议不会占用你太多时间。",
+      "explanation": "take up time 意为“占用时间”。"
+    },
+    {
+      "id": 4,
+      "question": "(8-13). Winter is coming. Poor Jack has to ______ money from his brother to buy a coat.",
+      "question_translation": {
+        "full": "冬天快来了。杰克不得不向兄弟借钱买外套。",
+        "items": [
+          {
+            "english": "borrow money from",
+            "chinese": "向……借钱"
+          },
+          {
+            "english": "have to",
+            "chinese": "不得不"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "lend",
+          "translation": "借出",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "ask",
+          "translation": "询问；请求",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "let",
+          "translation": "让；使",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "borrow",
+          "translation": "借入",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Winter is coming. Poor Jack has to borrow money from his brother to buy a coat.",
+      "complete_translation": "冬天快来了。杰克不得不向兄弟借钱买外套。",
+      "explanation": "borrow ... from ... 意为“向……借……”。"
+    },
+    {
+      "id": 5,
+      "question": "(9-12). —Is that girl in red Lucy?\n—No, she ______ be Lucy. She has gone to Hainan with her grandparents.",
+      "question_translation": {
+        "full": "——那个穿红衣服的女孩是露西吗？——不，不可能是露西。她和祖父母去海南了。",
+        "items": [
+          {
+            "english": "in red",
+            "chinese": "穿红色衣服"
+          },
+          {
+            "english": "has gone to",
+            "chinese": "已经去了"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "can",
+          "translation": "能；可能",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "must",
+          "translation": "一定",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "mustn't",
+          "translation": "禁止",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "can't",
+          "translation": "不可能",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "—Is that girl in red Lucy? —No, she can't be Lucy. She has gone to Hainan with her grandparents.",
+      "complete_translation": "——那个穿红衣服的女孩是露西吗？——不，不可能是露西。她和祖父母去海南了。",
+      "explanation": "can't 表示有根据的否定推测。"
+    },
+    {
+      "id": 6,
+      "question": "(11-14). You ______ have blamed him for his poor performance. After all, he had done his best.",
+      "question_translation": {
+        "full": "你本不应该因他的表现不佳而责备他。毕竟，他已经尽力了。",
+        "items": [
+          {
+            "english": "blame sb. for",
+            "chinese": "因……责备某人"
+          },
+          {
+            "english": "do one's best",
+            "chinese": "尽最大努力"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "needn't",
+          "translation": "本不必",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "shouldn't",
+          "translation": "本不应该",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "mustn't",
+          "translation": "禁止",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "should",
+          "translation": "应该",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "You shouldn't have blamed him for his poor performance. After all, he had done his best.",
+      "complete_translation": "你本不应该因他的表现不佳而责备他。毕竟，他已经尽力了。",
+      "explanation": "shouldn't have done 表示过去本不应该做某事。"
+    },
+    {
+      "id": 7,
+      "question": "(11-15). The cooking chicken ______ very good. I can't wait to eat it.",
+      "question_translation": {
+        "full": "正在烹煮的鸡肉闻起来很香。我迫不及待想吃。",
+        "items": [
+          {
+            "english": "can't wait to do",
+            "chinese": "迫不及待做某事"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "tastes",
+          "translation": "尝起来",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "feels",
+          "translation": "摸起来；感觉",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "sounds",
+          "translation": "听起来",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "smells",
+          "translation": "闻起来",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "The cooking chicken smells very good. I can't wait to eat it.",
+      "complete_translation": "正在烹煮的鸡肉闻起来很香。我迫不及待想吃。",
+      "explanation": "smell 作感官系动词，意为“闻起来”。"
+    },
+    {
+      "id": 8,
+      "question": "(12-2). Nowadays, the leak (泄露) of personal information ______ cause serious problems.",
+      "question_translation": {
+        "full": "如今，个人信息泄露可能会造成严重问题。",
+        "items": [
+          {
+            "english": "leak of personal information",
+            "chinese": "个人信息泄露"
+          },
+          {
+            "english": "cause serious problems",
+            "chinese": "造成严重问题"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "need",
+          "translation": "需要",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "can",
+          "translation": "可能；能够",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "should",
+          "translation": "应该",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "must",
+          "translation": "必须；一定",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "Nowadays, the leak of personal information can cause serious problems.",
+      "complete_translation": "如今，个人信息泄露可能会造成严重问题。",
+      "explanation": "can 在此表示可能性。"
+    },
+    {
+      "id": 9,
+      "question": "(12-14). Would you please ______ me to phone Jenny before I go out?",
+      "question_translation": {
+        "full": "我出门前，你能提醒我给珍妮打电话吗？",
+        "items": [
+          {
+            "english": "before I go out",
+            "chinese": "在我出门前"
+          },
+          {
+            "english": "remind me to phone Jenny",
+            "chinese": "提醒我给珍妮打电话"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "beg",
+          "translation": "恳求",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "warn",
+          "translation": "警告",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "remind",
+          "translation": "提醒",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "notice",
+          "translation": "注意到",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "Would you please remind me to phone Jenny before I go out?",
+      "complete_translation": "我出门前，你能提醒我给珍妮打电话吗？",
+      "explanation": "remind sb. to do sth. 意为“提醒某人做某事”。"
+    },
+    {
+      "id": 10,
+      "question": "(13-7). If you need any more information, don't hesitate to ______ me.",
+      "question_translation": {
+        "full": "如果你还需要更多信息，请随时联系我。",
+        "items": [
+          {
+            "english": "don't hesitate to",
+            "chinese": "请随时；不要犹豫"
+          },
+          {
+            "english": "any more information",
+            "chinese": "更多信息"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "complain",
+          "translation": "抱怨",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "contact",
+          "translation": "联系",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "convince",
+          "translation": "使信服",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "confirm",
+          "translation": "证实；确认",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "If you need any more information, don't hesitate to contact me.",
+      "complete_translation": "如果你还需要更多信息，请随时联系我。",
+      "explanation": "contact sb. 意为“联系某人”。"
+    },
+    {
+      "id": 11,
+      "question": "(13-12). His door is locked, so he ______ be at home.",
+      "question_translation": {
+        "full": "他的门锁着，所以他不可能在家。",
+        "items": [
+          {
+            "english": "door is locked",
+            "chinese": "门锁着"
+          },
+          {
+            "english": "be at home",
+            "chinese": "在家"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "needn't",
+          "translation": "不必",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "mustn't",
+          "translation": "禁止",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "shouldn't",
+          "translation": "不应该",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "can't",
+          "translation": "不可能",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "His door is locked, so he can't be at home.",
+      "complete_translation": "他的门锁着，所以他不可能在家。",
+      "explanation": "can't be 表示有根据的否定推测。"
+    },
+    {
+      "id": 12,
+      "question": "(15-7). I can drive a car, and I can ______ French.",
+      "question_translation": {
+        "full": "我会开车，也会说法语。",
+        "items": [
+          {
+            "english": "drive a car",
+            "chinese": "开车"
+          },
+          {
+            "english": "speak French",
+            "chinese": "说法语"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "talk",
+          "translation": "交谈",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "speak",
+          "translation": "说（某种语言）",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "say",
+          "translation": "说；讲（具体内容）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "tell",
+          "translation": "告诉",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "I can drive a car, and I can speak French.",
+      "complete_translation": "我会开车，也会说法语。",
+      "explanation": "表示会说某种语言用 speak。"
+    },
+
+
+
     
     {
       "id": 1,
