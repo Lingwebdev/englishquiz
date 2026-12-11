@@ -1,5 +1,492 @@
 {
   "questions": [
+        {
+      "id": 3,
+      "question": "China ______ great achievements in environmental protection in the past few years.",
+      "question_translation": {
+        "full": "过去几年，中国在环境保护方面取得了巨大的成就。",
+        "items": [
+          {
+            "english": "great achievements",
+            "chinese": "巨大的成就"
+          },
+          {
+            "english": "environmental protection",
+            "chinese": "环境保护"
+          },
+          {
+            "english": "in the past few years",
+            "chinese": "在过去几年里"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "have made",
+          "translation": "已经取得（现在完成时，复数主语）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "had made",
+          "translation": "已经取得（过去完成时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "has made",
+          "translation": "已经取得（现在完成时，第三人称单数主语）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "was making",
+          "translation": "当时正在取得（过去进行时）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "China has made great achievements in environmental protection in the past few years.",
+      "complete_translation": "过去几年，中国在环境保护方面取得了巨大的成就。",
+      "explanation": "一般过去几年与现在完成时连用；China 是第三人称单数，助动词用 has。"
+    },
+    {
+      "id": 6,
+      "question": "He ______ in London since he was a child.",
+      "question_translation": {
+        "full": "他从小就住在伦敦。",
+        "items": [
+          {
+            "english": "since",
+            "chinese": "自从"
+          },
+          {
+            "english": "since he was a child",
+            "chinese": "自从他还是个孩子时"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "lives",
+          "translation": "居住（一般现在时）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "lived",
+          "translation": "居住（一般过去时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "has lived",
+          "translation": "一直居住（现在完成时）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "was living",
+          "translation": "当时正在居住（过去进行时）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "He has lived in London since he was a child.",
+      "complete_translation": "他从小就住在伦敦。",
+      "explanation": "since 表示动作从过去持续到现在，主句通常用现在完成时。"
+    },
+    {
+      "id": 7,
+      "question": "The plane ______ when we got to the airport.",
+      "question_translation": {
+        "full": "我们到达机场时，飞机已经起飞了。",
+        "items": [
+          {
+            "english": "take off",
+            "chinese": "起飞"
+          },
+          {
+            "english": "get to the airport",
+            "chinese": "到达机场"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "had taken off",
+          "translation": "已经起飞（过去完成时）",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "has taken off",
+          "translation": "已经起飞（现在完成时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "will take off",
+          "translation": "将要起飞",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "is taking off",
+          "translation": "正在起飞",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "The plane had taken off when we got to the airport.",
+      "complete_translation": "我们到达机场时，飞机已经起飞了。",
+      "explanation": "飞机起飞发生在“我们到达机场”这一过去动作之前，故用过去完成时。"
+    },
+    {
+      "id": 8,
+      "question": "I ______ for ten years.",
+      "question_translation": {
+        "full": "我从事园艺已经十年了。",
+        "items": [
+          {
+            "english": "for ten years",
+            "chinese": "十年之久"
+          },
+          {
+            "english": "garden",
+            "chinese": "从事园艺；做园艺工作"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "have been gardening",
+          "translation": "一直从事园艺（现在完成进行时）",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "had been gardening",
+          "translation": "过去一直从事园艺（过去完成进行时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "am gardening",
+          "translation": "正在从事园艺（现在进行时）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "am being gardening",
+          "translation": "错误搭配",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "I have been gardening for ten years.",
+      "complete_translation": "我从事园艺已经十年了。",
+      "explanation": "for ten years 表示动作持续十年并延续到现在，强调持续过程时用现在完成进行时。"
+    },
+    {
+      "id": 9,
+      "question": "In the past 5 years, Sharon ______ her country twice.",
+      "question_translation": {
+        "full": "在过去五年里，Sharon 已经访问过她的国家两次。",
+        "items": [
+          {
+            "english": "in the past 5 years",
+            "chinese": "在过去五年里"
+          },
+          {
+            "english": "twice",
+            "chinese": "两次"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "visits",
+          "translation": "访问（一般现在时）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "has visited",
+          "translation": "已经访问过（现在完成时）",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "will visit",
+          "translation": "将要访问",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "is visiting",
+          "translation": "正在访问",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "In the past 5 years, Sharon has visited her country twice.",
+      "complete_translation": "在过去五年里，Sharon 已经访问过她的国家两次。",
+      "explanation": "in the past five years 与现在完成时连用，表示截至现在的经历。"
+    },
+    {
+      "id": 10,
+      "question": "I know all about the story because I ______ it three times.",
+      "question_translation": {
+        "full": "我对这个故事了如指掌，因为我已经读过三遍了。",
+        "items": [
+          {
+            "english": "know all about",
+            "chinese": "对……了如指掌"
+          },
+          {
+            "english": "three times",
+            "chinese": "三次"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "had read",
+          "translation": "已经读过（过去完成时）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "read",
+          "translation": "读了（一般过去时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "have read",
+          "translation": "已经读过（现在完成时）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "had been reading",
+          "translation": "过去一直在读（过去完成进行时）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "I know all about the story because I have read it three times.",
+      "complete_translation": "我对这个故事了如指掌，因为我已经读过三遍了。",
+      "explanation": "读过三遍是截至现在的经历，对现在有影响，因此用现在完成时。"
+    },
+    {
+      "id": 11,
+      "question": "He was late again because he ______.",
+      "question_translation": {
+        "full": "他又迟到了，因为他睡过头了。",
+        "items": [
+          {
+            "english": "be late",
+            "chinese": "迟到"
+          },
+          {
+            "english": "oversleep",
+            "chinese": "睡过头"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "oversleeps",
+          "translation": "睡过头（一般现在时）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "had overslept",
+          "translation": "此前已经睡过头（过去完成时）",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "has overslept",
+          "translation": "已经睡过头（现在完成时）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "was oversleeping",
+          "translation": "当时正在睡过头（过去进行时）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "He was late again because he had overslept.",
+      "complete_translation": "他又迟到了，因为他睡过头了。",
+      "explanation": "睡过头发生在迟到之前，故用过去完成时。"
+    },
+    {
+      "id": 12,
+      "question": "By the time I got home, my grandmother ______ the dinner and was watching TV.",
+      "question_translation": {
+        "full": "我到家时，奶奶已经做好晚饭，正在看电视。",
+        "items": [
+          {
+            "english": "By the time",
+            "chinese": "到……时候"
+          },
+          {
+            "english": "prepare dinner",
+            "chinese": "准备晚饭"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "prepared",
+          "translation": "准备（一般过去时）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "has prepared",
+          "translation": "已经准备（现在完成时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "had prepared",
+          "translation": "已经准备（过去完成时）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "prepares",
+          "translation": "准备（一般现在时）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "By the time I got home, my grandmother had prepared the dinner and was watching TV.",
+      "complete_translation": "我到家时，奶奶已经做好晚饭，正在看电视。",
+      "explanation": "到过去某个时间时，先发生的动作常用过去完成时。"
+    },
+    {
+      "id": 14,
+      "question": "Professor Johnson, along with his students, ______ on the program day and night to meet the deadline nowadays.",
+      "question_translation": {
+        "full": "如今，约翰逊教授和他的学生们为了赶上截止日期，正日夜不停地研究这个项目。",
+        "items": [
+          {
+            "english": "along with",
+            "chinese": "连同；和……一起"
+          },
+          {
+            "english": "day and night",
+            "chinese": "日夜；夜以继日"
+          },
+          {
+            "english": "meet the deadline",
+            "chinese": "赶上截止日期"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "were working",
+          "translation": "当时正在工作（过去进行时，复数）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "are working",
+          "translation": "正在工作（现在进行时，复数）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "was working",
+          "translation": "当时正在工作（过去进行时，单数）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "is working",
+          "translation": "正在工作（现在进行时，单数）",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Professor Johnson, along with his students, is working on the program day and night to meet the deadline nowadays.",
+      "complete_translation": "如今，约翰逊教授和他的学生们为了赶上截止日期，正日夜不停地研究这个项目。",
+      "explanation": "主语是 Professor Johnson；along with his students 不影响主谓一致。nowadays 表示当前情况，使用 is working。"
+    },
+    {
+      "id": 15,
+      "question": "—Jenny, your new tape player looks great.\n—Oh, it’s not new. I ______ it for three years.",
+      "question_translation": {
+        "full": "——Jenny，你的新磁带播放机看起来很棒。——哦，它不是新的。我已经拥有它三年了。",
+        "items": [
+          {
+            "english": "tape player",
+            "chinese": "磁带播放机"
+          },
+          {
+            "english": "for three years",
+            "chinese": "三年之久"
+          },
+          {
+            "english": "have had",
+            "chinese": "已经拥有"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "have bought",
+          "translation": "已经买了（现在完成时）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "have had",
+          "translation": "已经拥有（现在完成时）",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "bought",
+          "translation": "买了（一般过去时）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "buy",
+          "translation": "买（一般现在时）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "—Jenny, your new tape player looks great. —Oh, it’s not new. I have had it for three years.",
+      "complete_translation": "——Jenny，你的新磁带播放机看起来很棒。——哦，它不是新的。我已经拥有它三年了。",
+      "explanation": "for three years 表示拥有这一状态持续三年；have 是状态动词，不能用 have bought 表示持续拥有。"
+    },
+
+
+
+
+    
     {
       "id": 1,
       "question": "My grandfather ______ a walk every day. He keeps in good health.",
