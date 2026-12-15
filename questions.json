@@ -1,6 +1,797 @@
 {
   "questions": [
+    {
+      "id": "(1-9)",
+      "question": "(1-9)Where are you going? — I'm going to the airport to ______ my friend.",
+      "question_translation": {
+        "full": "——你要去哪里？——我要去机场接我的朋友。",
+        "items": [
+          {
+            "english": "airport",
+            "chinese": "机场"
+          },
+          {
+            "english": "pick up",
+            "chinese": "接（某人）；取（某物）"
+          },
+          {
+            "english": "wake up",
+            "chinese": "叫醒"
+          },
+          {
+            "english": "give up",
+            "chinese": "放弃"
+          },
+          {
+            "english": "put up",
+            "chinese": "张贴；搭建"
+          }
+        ]
+      },
+      "choices": [
         {
+          "id": "A",
+          "text": "wake up",
+          "translation": "叫醒",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "give up",
+          "translation": "放弃",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "pick up",
+          "translation": "接（某人）；取（某物）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "put up",
+          "translation": "张贴；搭建",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "I'm going to the airport to pick up my friend.",
+      "complete_translation": "我要去机场接我的朋友。",
+      "explanation": "pick up 意为“接（某人）”，符合去机场接朋友的语境；其他短语分别意为“叫醒、放弃、张贴/搭建”。"
+    },
+    {
+      "id": "(1-10)",
+      "question": "(1-10)The supermarket is far from Mary's house. So she ______ only once a week.",
+      "question_translation": {
+        "full": "超市离玛丽家很远，所以她每周只去购物一次。",
+        "items": [
+          {
+            "english": "supermarket",
+            "chinese": "超市"
+          },
+          {
+            "english": "be far from",
+            "chinese": "离……远"
+          },
+          {
+            "english": "go shopping",
+            "chinese": "去购物"
+          },
+          {
+            "english": "once a week",
+            "chinese": "每周一次"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "has been there",
+          "translation": "曾经去过那里（现在已回来）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "goes shopping",
+          "translation": "去购物",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "was shopping",
+          "translation": "当时正在购物",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "has gone there",
+          "translation": "已经去了那里（现在还在那里或途中）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "The supermarket is far from Mary's house. So she goes shopping only once a week.",
+      "complete_translation": "超市离玛丽家很远，所以她每周只去购物一次。",
+      "explanation": "once a week 表示经常性的频率，应用一般现在时；主语 she 是第三人称单数，谓语用 goes。"
+    },
+    {
+      "id": "(2-13)",
+      "question": "(2-13)There ______ an art exhibition in Zhengzhou next Friday.",
+      "question_translation": {
+        "full": "下周五郑州将有一场艺术展览。",
+        "items": [
+          {
+            "english": "There be",
+            "chinese": "某地有某物"
+          },
+          {
+            "english": "art exhibition",
+            "chinese": "艺术展览"
+          },
+          {
+            "english": "next Friday",
+            "chinese": "下周五"
+          },
+          {
+            "english": "Zhengzhou",
+            "chinese": "郑州"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "will have",
+          "translation": "将有（不用于此处的 There be 结构）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "is",
+          "translation": "是；有（一般现在时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "is going to have",
+          "translation": "打算有（不用于此处的 There be 结构）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "will be",
+          "translation": "将会有",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "There will be an art exhibition in Zhengzhou next Friday.",
+      "complete_translation": "下周五郑州将有一场艺术展览。",
+      "explanation": "There be 句型表示“某地有某物”；根据 next Friday，应用将来时 There will be + 名词。"
+    },
+    {
+      "id": "(3-10)",
+      "question": "(3-10)I'm sorry, but I ______ you were here. When did you come back?",
+      "question_translation": {
+        "full": "对不起，我不知道你在这里。你什么时候回来的？",
+        "items": [
+          {
+            "english": "I'm sorry",
+            "chinese": "对不起"
+          },
+          {
+            "english": "know",
+            "chinese": "知道；了解"
+          },
+          {
+            "english": "be here",
+            "chinese": "在这里"
+          },
+          {
+            "english": "come back",
+            "chinese": "回来"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "didn't know",
+          "translation": "不知道（过去时）",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "don't know",
+          "translation": "不知道（一般现在时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "hasn't know",
+          "translation": "错误形式；has 后不能直接接 know 原形",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "haven't know",
+          "translation": "错误形式；have 后不能直接接 know 原形",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "I'm sorry, but I didn't know you were here. When did you come back?",
+      "complete_translation": "对不起，我不知道你在这里。你什么时候回来的？",
+      "explanation": "didn't know 表示过去不知道这一情况；助动词 did 后接动词原形。"
+    },
+    {
+      "id": "(6-3)",
+      "question": "(6-3)I have to study hard in order to ______ the other students in my class.",
+      "question_translation": {
+        "full": "为了赶上班里的其他同学，我必须努力学习。",
+        "items": [
+          {
+            "english": "have to",
+            "chinese": "不得不；必须"
+          },
+          {
+            "english": "study hard",
+            "chinese": "努力学习"
+          },
+          {
+            "english": "in order to",
+            "chinese": "为了"
+          },
+          {
+            "english": "keep up with",
+            "chinese": "跟上；赶上"
+          },
+          {
+            "english": "the other students",
+            "chinese": "其他学生"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "put up with",
+          "translation": "忍受",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "keep in touch with",
+          "translation": "与……保持联系",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "keep up with",
+          "translation": "跟上；赶上",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "keep away from",
+          "translation": "远离；避免接近",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "I have to study hard in order to keep up with the other students in my class.",
+      "complete_translation": "为了赶上班里的其他同学，我必须努力学习。",
+      "explanation": "keep up with 意为“跟上；赶上”，符合努力学习以达到其他同学水平的语境。"
+    },
+    {
+      "id": "(8-9)",
+      "question": "(8-9)It ______ outside. I have to stay at home.",
+      "question_translation": {
+        "full": "外面正在下雨。我不得不待在家里。",
+        "items": [
+          {
+            "english": "outside",
+            "chinese": "在外面"
+          },
+          {
+            "english": "stay at home",
+            "chinese": "待在家里"
+          },
+          {
+            "english": "have to",
+            "chinese": "不得不；必须"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "rain",
+          "translation": "下雨（动词原形）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "is raining",
+          "translation": "正在下雨",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "rained",
+          "translation": "下过雨（一般过去时）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "has rained",
+          "translation": "已经下过雨",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "It is raining outside. I have to stay at home.",
+      "complete_translation": "外面正在下雨。我不得不待在家里。",
+      "explanation": "根据语境，外面此刻正在下雨，应用现在进行时 am/is/are + 动词-ing；It 后用 is。"
+    },
+    {
+      "id": "(8-14)",
+      "question": "(8-14)Since computers were introduced, they ______ to be useful tools for people weak in math.",
+      "question_translation": {
+        "full": "自从计算机被引进以来，它们已经被证明是数学较弱的人们的有用工具。",
+        "items": [
+          {
+            "english": "since",
+            "chinese": "自从；自……以来"
+          },
+          {
+            "english": "be introduced",
+            "chinese": "被引进"
+          },
+          {
+            "english": "prove to be",
+            "chinese": "证明是；结果是"
+          },
+          {
+            "english": "useful tool",
+            "chinese": "有用的工具"
+          },
+          {
+            "english": "be weak in math",
+            "chinese": "数学较弱；不擅长数学"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "had proved",
+          "translation": "已经证明（过去完成时）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "have proved",
+          "translation": "已经证明（现在完成时）",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "will prove",
+          "translation": "将会证明",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "are proving",
+          "translation": "正在证明",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "Since computers were introduced, they have proved to be useful tools for people weak in math.",
+      "complete_translation": "自从计算机被引进以来，它们已经被证明是数学较弱的人们的有用工具。",
+      "explanation": "since 表示“自从……以来”，主句通常用现在完成时；主语 they 是复数，故用 have proved。"
+    },
+    {
+      "id": "(9-3)",
+      "question": "(9-3)The committee ______ been arguing about the economic problems among themselves for many hours.",
+      "question_translation": {
+        "full": "委员会成员彼此之间已经就经济问题争论了好几个小时。",
+        "items": [
+          {
+            "english": "committee",
+            "chinese": "委员会"
+          },
+          {
+            "english": "argue about",
+            "chinese": "就……争论"
+          },
+          {
+            "english": "economic problem",
+            "chinese": "经济问题"
+          },
+          {
+            "english": "among themselves",
+            "chinese": "他们彼此之间"
+          },
+          {
+            "english": "for many hours",
+            "chinese": "好几个小时"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "have",
+          "translation": "已经（与复数主语连用）",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "has",
+          "translation": "已经（与第三人称单数主语连用）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "could have",
+          "translation": "本来可以；可能已经",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "can have",
+          "translation": "可能有；能够有",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "The committee have been arguing about the economic problems among themselves for many hours.",
+      "complete_translation": "委员会成员彼此之间已经就经济问题争论了好几个小时。",
+      "explanation": "themselves 和 among themselves 强调委员会成员彼此之间，committee 按复数意义理解，故用 have。for many hours 强调动作持续，构成现在完成进行时。"
+    },
+    {
+      "id": "(9-6)",
+      "question": "(9-6)It rained heavily, and it is very kind of him to ______ this umbrella with me.",
+      "question_translation": {
+        "full": "雨下得很大，他愿意和我共用这把雨伞，真是太好了。",
+        "items": [
+          {
+            "english": "rain heavily",
+            "chinese": "下大雨"
+          },
+          {
+            "english": "It is kind of sb. to do sth.",
+            "chinese": "某人做某事真是太好了"
+          },
+          {
+            "english": "umbrella",
+            "chinese": "雨伞"
+          },
+          {
+            "english": "share ... with ...",
+            "chinese": "与……分享/共用……"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "use",
+          "translation": "使用",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "share",
+          "translation": "分享；共用",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "take",
+          "translation": "拿；带走",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "bring",
+          "translation": "带来",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "It rained heavily, and it is very kind of him to share this umbrella with me.",
+      "complete_translation": "雨下得很大，他愿意和我共用这把雨伞，真是太好了。",
+      "explanation": "share sth. with sb. 意为“与某人分享/共用某物”；share this umbrella with me 即“和我共用这把雨伞”。"
+    },
+    {
+      "id": "(10-5)",
+      "question": "(10-5)We can't ______ making a plan for the trip. Winter vacation is only one week from now.",
+      "question_translation": {
+        "full": "我们不能再推迟制定旅行计划了。离寒假只有一周了。",
+        "items": [
+          {
+            "english": "make a plan",
+            "chinese": "制订计划"
+          },
+          {
+            "english": "trip",
+            "chinese": "旅行"
+          },
+          {
+            "english": "winter vacation",
+            "chinese": "寒假"
+          },
+          {
+            "english": "put off",
+            "chinese": "推迟；延期"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "take off",
+          "translation": "脱下；起飞",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "think up",
+          "translation": "想出；构思",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "put off",
+          "translation": "推迟；延期",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "set up",
+          "translation": "建立；搭建",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "We can't put off making a plan for the trip. Winter vacation is only one week from now.",
+      "complete_translation": "我们不能再推迟制定旅行计划了。离寒假只有一周了。",
+      "explanation": "put off 意为“推迟；延期”，后接名词或动名词；put off making a plan 表示“推迟制定计划”。"
+    },
+    {
+      "id": "(10-10)",
+      "question": "(10-10)By the end of last week, they ______ the bridge.",
+      "question_translation": {
+        "full": "到上周末为止，他们已经完成了这座桥。",
+        "items": [
+          {
+            "english": "by the end of",
+            "chinese": "到……结束时为止"
+          },
+          {
+            "english": "last week",
+            "chinese": "上周"
+          },
+          {
+            "english": "complete",
+            "chinese": "完成"
+          },
+          {
+            "english": "bridge",
+            "chinese": "桥"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "has completed",
+          "translation": "已经完成（主谓不一致）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "completed",
+          "translation": "完成了（一般过去时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "will complete",
+          "translation": "将会完成",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "had completed",
+          "translation": "已经完成（过去完成时）",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "By the end of last week, they had completed the bridge.",
+      "complete_translation": "到上周末为止，他们已经完成了这座桥。",
+      "explanation": "by the end of last week 以过去某一时间为截止点，强调此前已完成的动作，应用过去完成时 had + 过去分词。"
+    },
+    {
+      "id": "(11-5)",
+      "question": "(11-5)Look! Many people ______ to music under the big tree over there.",
+      "question_translation": {
+        "full": "看！许多人正在那边的大树下随着音乐跳舞。",
+        "items": [
+          {
+            "english": "Look!",
+            "chinese": "看！"
+          },
+          {
+            "english": "many people",
+            "chinese": "许多人"
+          },
+          {
+            "english": "dance to music",
+            "chinese": "随着音乐跳舞"
+          },
+          {
+            "english": "under the big tree",
+            "chinese": "在大树下"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "dance",
+          "translation": "跳舞（一般现在时）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "dances",
+          "translation": "跳舞（第三人称单数）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "are dancing",
+          "translation": "正在跳舞",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "danced",
+          "translation": "跳了舞（一般过去时）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "Look! Many people are dancing to music under the big tree over there.",
+      "complete_translation": "看！许多人正在那边的大树下随着音乐跳舞。",
+      "explanation": "Look! 是现在进行时的标志词；主语 many people 是复数，故用 are dancing。"
+    },
+    {
+      "id": "(12-11)",
+      "question": "(12-11)He ______ the TikTok (抖音) videos when a car passed by.",
+      "question_translation": {
+        "full": "一辆汽车经过时，他正在看抖音视频。",
+        "items": [
+          {
+            "english": "TikTok video",
+            "chinese": "抖音视频"
+          },
+          {
+            "english": "when",
+            "chinese": "当……时"
+          },
+          {
+            "english": "pass by",
+            "chinese": "经过；路过"
+          },
+          {
+            "english": "was watching",
+            "chinese": "当时正在观看"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "is watching",
+          "translation": "正在看（现在进行时）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "watch",
+          "translation": "看（动词原形）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "was watching",
+          "translation": "当时正在看",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "watch",
+          "translation": "看（动词原形）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "He was watching the TikTok (抖音) videos when a car passed by.",
+      "complete_translation": "一辆汽车经过时，他正在看抖音视频。",
+      "explanation": "when 从句中的 passed by 是一般过去时，主句表示当时正在进行的动作，应用过去进行时 was watching。"
+    },
+    {
+      "id": "(15-14)",
+      "question": "(15-14)Make sure that you have prepared everything well before you ______ the plan.",
+      "question_translation": {
+        "full": "在执行计划之前，确保你已经把一切准备妥当。",
+        "items": [
+          {
+            "english": "make sure",
+            "chinese": "确保；务必"
+          },
+          {
+            "english": "prepare",
+            "chinese": "准备"
+          },
+          {
+            "english": "before",
+            "chinese": "在……之前"
+          },
+          {
+            "english": "carry out",
+            "chinese": "执行；实施"
+          },
+          {
+            "english": "plan",
+            "chinese": "计划"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "carry out",
+          "translation": "执行；实施",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "break out",
+          "translation": "爆发",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "turn out",
+          "translation": "结果是；证明是",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "put out",
+          "translation": "扑灭；出版；生产",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Make sure that you have prepared everything well before you carry out the plan.",
+      "complete_translation": "在执行计划之前，确保你已经把一切准备妥当。",
+      "explanation": "carry out 意为“执行；实施”，常与 plan 连用，carry out the plan 表示“执行计划”。"
+    },
+        
+    
+    
+    
+    
+    {
       "id": 3,
       "question": "China ______ great achievements in environmental protection in the past few years.",
       "question_translation": {
