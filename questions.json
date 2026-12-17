@@ -1,5 +1,843 @@
 {
   "questions": [
+        {
+      "id": 1,
+      "question": "(U10-1)Our school library ______ with plants, lovely desks and chairs, so I feel relaxed while studying or reading there.",
+      "question_translation": {
+        "full": "我们学校的图书馆装饰着植物、漂亮的桌椅，因此我在那里学习或阅读时感到很放松。",
+        "items": [
+          {
+            "english": "school library",
+            "chinese": "学校图书馆"
+          },
+          {
+            "english": "be decorated with",
+            "chinese": "用……装饰"
+          },
+          {
+            "english": "feel relaxed",
+            "chinese": "感到放松"
+          },
+          {
+            "english": "while studying or reading",
+            "chinese": "在学习或阅读时"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "decorates",
+          "translation": "装饰（主动语态，第三人称单数）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "decorate",
+          "translation": "装饰（动词原形）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "is decorated",
+          "translation": "被装饰（一般现在时被动语态）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "was decorating",
+          "translation": "当时正在装饰（过去进行时）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "Our school library is decorated with plants, lovely desks and chairs, so I feel relaxed while studying or reading there.",
+      "complete_translation": "我们学校的图书馆装饰着植物、漂亮的桌椅，因此我在那里学习或阅读时感到很放松。",
+      "explanation": "library 与 decorate 之间是被动关系，表示图书馆“被装饰”。主语是单数，且描述现在的状态，使用一般现在时被动语态 is decorated。"
+    },
+    {
+      "id": 2,
+      "question": "(U10-2)A new factory in our city ______ next year.",
+      "question_translation": {
+        "full": "我们城市的一家新工厂将于明年建成。",
+        "items": [
+          {
+            "english": "factory",
+            "chinese": "工厂"
+          },
+          {
+            "english": "next year",
+            "chinese": "明年"
+          },
+          {
+            "english": "be built",
+            "chinese": "被建造"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "is built",
+          "translation": "被建造（一般现在时被动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "will build",
+          "translation": "将建造（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "are built",
+          "translation": "被建造（复数主语）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "will be built",
+          "translation": "将被建造（一般将来时被动语态）",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "A new factory in our city will be built next year.",
+      "complete_translation": "我们城市的一家新工厂将于明年建成。",
+      "explanation": "factory 是 build 的承受者，应用被动语态；next year 表示将来，结构为 will be + 过去分词。"
+    },
+    {
+      "id": 3,
+      "question": "(U10-3)This kind of jacket ______ everywhere this season.",
+      "question_translation": {
+        "full": "这种夹克这个季节到处都能见到。",
+        "items": [
+          {
+            "english": "this kind of",
+            "chinese": "这种"
+          },
+          {
+            "english": "jacket",
+            "chinese": "夹克"
+          },
+          {
+            "english": "everywhere",
+            "chinese": "到处"
+          },
+          {
+            "english": "this season",
+            "chinese": "这个季节"
+          },
+          {
+            "english": "can be seen",
+            "chinese": "能够被看见"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "see",
+          "translation": "看见（动词原形）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "are seen",
+          "translation": "被看见（复数主语）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "can see",
+          "translation": "能够看见（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "can be seen",
+          "translation": "能够被看见（含情态动词的被动语态）",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "This kind of jacket can be seen everywhere this season.",
+      "complete_translation": "这种夹克这个季节到处都能见到。",
+      "explanation": "jacket 是 see 的承受者，应用被动语态。含情态动词 can 的被动语态结构为 can be + 过去分词。"
+    },
+    {
+      "id": 4,
+      "question": "(U10-4)The kids must ______ while we are away.",
+      "question_translation": {
+        "full": "我们不在的时候，孩子们必须得到妥善照顾。",
+        "items": [
+          {
+            "english": "the kids",
+            "chinese": "孩子们"
+          },
+          {
+            "english": "must",
+            "chinese": "必须"
+          },
+          {
+            "english": "while we are away",
+            "chinese": "我们不在的时候"
+          },
+          {
+            "english": "take good care of",
+            "chinese": "好好照顾"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "take good care",
+          "translation": "好好照顾（缺少介词 of）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "be taken good care",
+          "translation": "被好好照顾（缺少介词 of）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "take good care of",
+          "translation": "好好照顾（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "be taken good care of",
+          "translation": "被好好照顾",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "The kids must be taken good care of while we are away.",
+      "complete_translation": "我们不在的时候，孩子们必须得到妥善照顾。",
+      "explanation": "kids 是 take care of 的承受者，应用被动语态。含情态动词 must 的被动语态为 must be + 过去分词；介词 of 不能省略。"
+    },
+    {
+      "id": 5,
+      "question": "(U10-5)The manager found that his office ______ the day before.",
+      "question_translation": {
+        "full": "经理发现他的办公室前一天已经被人闯入了。",
+        "items": [
+          {
+            "english": "manager",
+            "chinese": "经理"
+          },
+          {
+            "english": "office",
+            "chinese": "办公室"
+          },
+          {
+            "english": "the day before",
+            "chinese": "前一天"
+          },
+          {
+            "english": "break into",
+            "chinese": "闯入"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "had broken in",
+          "translation": "此前闯入（主动语态且搭配不当）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "has been broken into",
+          "translation": "已经被闯入（现在完成时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "had been broken into",
+          "translation": "此前已经被闯入（过去完成时被动语态）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "has been broken in",
+          "translation": "已经被闯入（搭配及语态错误）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "The manager found that his office had been broken into the day before.",
+      "complete_translation": "经理发现他的办公室前一天已经被人闯入了。",
+      "explanation": "闯入办公室发生在 found 这一过去动作之前，应用过去完成时；office 是动作的承受者，因此用过去完成时被动语态 had been + 过去分词。break into 意为“闯入”。"
+    },
+    {
+      "id": 6,
+      "question": "(U10-6)A great number of trees ______ in the past few years in the forest.",
+      "question_translation": {
+        "full": "在过去几年里，森林里已经种植了大量树木。",
+        "items": [
+          {
+            "english": "a great number of",
+            "chinese": "大量的"
+          },
+          {
+            "english": "tree",
+            "chinese": "树木"
+          },
+          {
+            "english": "in the past few years",
+            "chinese": "在过去几年里"
+          },
+          {
+            "english": "plant",
+            "chinese": "种植"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "have planted",
+          "translation": "已经种植（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "have been planted",
+          "translation": "已经被种植（现在完成时被动语态）",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "will plant",
+          "translation": "将种植（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "planted",
+          "translation": "种植了（过去式）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "A great number of trees have been planted in the past few years in the forest.",
+      "complete_translation": "在过去几年里，森林里已经种植了大量树木。",
+      "explanation": "in the past few years 常与现在完成时连用。trees 是 plant 的承受者，故用现在完成时被动语态 have been + 过去分词。"
+    },
+    {
+      "id": 7,
+      "question": "(U10-7)Tomorrow's lecture ______ by Joe Smith, a young scientist from America.",
+      "question_translation": {
+        "full": "明天的讲座将由来自美国的年轻科学家乔·史密斯主讲。",
+        "items": [
+          {
+            "english": "lecture",
+            "chinese": "讲座"
+          },
+          {
+            "english": "tomorrow",
+            "chinese": "明天"
+          },
+          {
+            "english": "young scientist",
+            "chinese": "年轻科学家"
+          },
+          {
+            "english": "be given by",
+            "chinese": "由……主讲"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "will give",
+          "translation": "将给予（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "gave",
+          "translation": "给予了（一般过去时）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "was given",
+          "translation": "被给予（一般过去时被动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "will be given",
+          "translation": "将被给予/主讲（一般将来时被动语态）",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Tomorrow's lecture will be given by Joe Smith, a young scientist from America.",
+      "complete_translation": "明天的讲座将由来自美国的年轻科学家乔·史密斯主讲。",
+      "explanation": "lecture 是 give 的承受者，且 tomorrow 表示将来，应用一般将来时被动语态 will be given。"
+    },
+    {
+      "id": 8,
+      "question": "(U10-8)Don't park your car here, or you ______ $100.",
+      "question_translation": {
+        "full": "不要把车停在这里，否则你将被罚款100美元。",
+        "items": [
+          {
+            "english": "park",
+            "chinese": "停车"
+          },
+          {
+            "english": "or",
+            "chinese": "否则"
+          },
+          {
+            "english": "be fined",
+            "chinese": "被罚款"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "are fined",
+          "translation": "被罚款（一般现在时被动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "were fined",
+          "translation": "被罚款了（一般过去时被动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "will be fined",
+          "translation": "将被罚款（一般将来时被动语态）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "will fine",
+          "translation": "将罚款（主动语态）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "Don't park your car here, or you will be fined $100.",
+      "complete_translation": "不要把车停在这里，否则你将被罚款100美元。",
+      "explanation": "you 是 fine 的承受者；or 引出的结果表示将来可能发生的情况，因此用一般将来时被动语态 will be fined。"
+    },
+    {
+      "id": 9,
+      "question": "(U10-9)The new bridge ______ in our city next year.",
+      "question_translation": {
+        "full": "这座新桥明年将在我们城市建成。",
+        "items": [
+          {
+            "english": "new bridge",
+            "chinese": "新桥"
+          },
+          {
+            "english": "in our city",
+            "chinese": "在我们城市"
+          },
+          {
+            "english": "next year",
+            "chinese": "明年"
+          },
+          {
+            "english": "be built",
+            "chinese": "被建造"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "will build",
+          "translation": "将建造（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "will be built",
+          "translation": "将被建造（一般将来时被动语态）",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "is building",
+          "translation": "正在建造（主动进行时）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "builds",
+          "translation": "建造（一般现在时主动语态）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "The new bridge will be built in our city next year.",
+      "complete_translation": "这座新桥明年将在我们城市建成。",
+      "explanation": "bridge 是 build 的承受者，next year 表示将来，故使用 will be + 过去分词构成一般将来时被动语态。"
+    },
+    {
+      "id": 10,
+      "question": "(U10-10)A lot of trees ______ down to make paper every year.",
+      "question_translation": {
+        "full": "每年都有许多树木被砍伐来造纸。",
+        "items": [
+          {
+            "english": "a lot of",
+            "chinese": "许多"
+          },
+          {
+            "english": "tree",
+            "chinese": "树木"
+          },
+          {
+            "english": "cut down",
+            "chinese": "砍倒"
+          },
+          {
+            "english": "make paper",
+            "chinese": "造纸"
+          },
+          {
+            "english": "every year",
+            "chinese": "每年"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "are cut",
+          "translation": "被砍伐（一般现在时被动语态）",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "cut",
+          "translation": "砍（动词原形/过去式）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "have cut",
+          "translation": "已经砍伐（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "were cut",
+          "translation": "被砍伐了（一般过去时被动语态）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "A lot of trees are cut down to make paper every year.",
+      "complete_translation": "每年都有许多树木被砍伐来造纸。",
+      "explanation": "every year 表示经常发生的动作，使用一般现在时。trees 是 cut down 的承受者，故用一般现在时被动语态 are cut down。"
+    },
+    {
+      "id": 11,
+      "question": "(U10-11)He raised his voice in order that he could ______.",
+      "question_translation": {
+        "full": "他提高了声音，以便别人能够听见他。",
+        "items": [
+          {
+            "english": "raise one's voice",
+            "chinese": "提高某人的声音"
+          },
+          {
+            "english": "in order that",
+            "chinese": "以便；为了"
+          },
+          {
+            "english": "could",
+            "chinese": "能够"
+          },
+          {
+            "english": "be heard",
+            "chinese": "被听见"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "hear",
+          "translation": "听见（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "be hearing",
+          "translation": "正在听（进行形式）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "heard",
+          "translation": "听见（过去式/过去分词）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "be heard",
+          "translation": "被听见（被动语态）",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "He raised his voice in order that he could be heard.",
+      "complete_translation": "他提高了声音，以便别人能够听见他。",
+      "explanation": "he 是 hear 的承受者，应用被动语态。情态动词 could 后接 be + 过去分词，即 could be heard。"
+    },
+    {
+      "id": 12,
+      "question": "(U10-12)The wall was ______ by Jim yesterday.",
+      "question_translation": {
+        "full": "这面墙昨天是由吉姆粉刷的。",
+        "items": [
+          {
+            "english": "wall",
+            "chinese": "墙"
+          },
+          {
+            "english": "by",
+            "chinese": "由（引出动作执行者）"
+          },
+          {
+            "english": "yesterday",
+            "chinese": "昨天"
+          },
+          {
+            "english": "paint",
+            "chinese": "粉刷；涂漆"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "paint",
+          "translation": "粉刷（动词原形）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "to paint",
+          "translation": "去粉刷（不定式）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "painted",
+          "translation": "被粉刷（过去分词）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "painting",
+          "translation": "正在粉刷/粉刷这件事",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "The wall was painted by Jim yesterday.",
+      "complete_translation": "这面墙昨天是由吉姆粉刷的。",
+      "explanation": "was 后接过去分词构成一般过去时被动语态 was painted；by Jim 表示动作的执行者。"
+    },
+    {
+      "id": 13,
+      "question": "(U10-13)Mr. Johnson is now ______ by the manager in the office.",
+      "question_translation": {
+        "full": "约翰逊先生现在正在办公室接受经理的面试。",
+        "items": [
+          {
+            "english": "be interviewed",
+            "chinese": "接受面试"
+          },
+          {
+            "english": "now",
+            "chinese": "现在"
+          },
+          {
+            "english": "manager",
+            "chinese": "经理"
+          },
+          {
+            "english": "in the office",
+            "chinese": "在办公室"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "interviewed",
+          "translation": "被面试（过去分词）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "being interviewed",
+          "translation": "正在被面试（现在进行时被动语态）",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "interviewing",
+          "translation": "正在面试（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "having interviewed",
+          "translation": "已经面试过",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "Mr. Johnson is now being interviewed by the manager in the office.",
+      "complete_translation": "约翰逊先生现在正在办公室接受经理的面试。",
+      "explanation": "now 表示动作正在发生；Mr. Johnson 是 interview 的承受者，应用现在进行时被动语态 am/is/are being + 过去分词。"
+    },
+    {
+      "id": 14,
+      "question": "(U10-14)A lot of new medicines ______ by scientists in the near future.",
+      "question_translation": {
+        "full": "在不久的将来，科学家将研发出许多新药。",
+        "items": [
+          {
+            "english": "a lot of",
+            "chinese": "许多"
+          },
+          {
+            "english": "medicine",
+            "chinese": "药物"
+          },
+          {
+            "english": "scientist",
+            "chinese": "科学家"
+          },
+          {
+            "english": "in the near future",
+            "chinese": "在不久的将来"
+          },
+          {
+            "english": "develop",
+            "chinese": "研发；开发"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "develop",
+          "translation": "研发（动词原形）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "are developed",
+          "translation": "被研发（一般现在时被动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "will develop",
+          "translation": "将研发（主动语态）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "will be developed",
+          "translation": "将被研发（一般将来时被动语态）",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "A lot of new medicines will be developed by scientists in the near future.",
+      "complete_translation": "在不久的将来，科学家将研发出许多新药。",
+      "explanation": "medicines 是 develop 的承受者；in the near future 表示将来，应用一般将来时被动语态 will be developed。"
+    },
+    {
+      "id": 15,
+      "question": "(U10-15)In our school, bikes ______ in good order every day.",
+      "question_translation": {
+        "full": "在我们学校，自行车每天都被整齐地停放。",
+        "items": [
+          {
+            "english": "in our school",
+            "chinese": "在我们学校"
+          },
+          {
+            "english": "bike",
+            "chinese": "自行车"
+          },
+          {
+            "english": "in good order",
+            "chinese": "整齐地；井然有序地"
+          },
+          {
+            "english": "every day",
+            "chinese": "每天"
+          },
+          {
+            "english": "park",
+            "chinese": "停放"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "park",
+          "translation": "停放（动词原形）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "parked",
+          "translation": "停放了（过去式/过去分词）",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "are parked",
+          "translation": "被停放（一般现在时被动语态）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "were parked",
+          "translation": "被停放了（一般过去时被动语态）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "In our school, bikes are parked in good order every day.",
+      "complete_translation": "在我们学校，自行车每天都被整齐地停放。",
+      "explanation": "every day 表示经常发生的动作，使用一般现在时；bikes 是 park 的承受者，故用一般现在时被动语态 are parked。"
+    },
+
+
+
+
+    
     {
       "id": "(1-9)",
       "question": "(1-9)Where are you going? — I'm going to the airport to ______ my friend.",
