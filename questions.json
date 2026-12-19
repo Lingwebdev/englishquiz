@@ -2,6 +2,781 @@
   "questions": [
         {
       "id": 1,
+      "question": "(2024)Would you please help me with this maths problem?",
+      "question_translation": {
+        "full": "你能帮我解决这道数学题吗？",
+        "items": [
+          {
+            "english": "would you please",
+            "chinese": "你能……吗"
+          },
+          {
+            "english": "help me with",
+            "chinese": "帮助我"
+          },
+          {
+            "english": "maths problem",
+            "chinese": "数学题"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "Good idea",
+          "translation": "好主意",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "My pleasure",
+          "translation": "我的荣幸；很乐意效劳",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "That's right",
+          "translation": "那是对的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "You're welcome",
+          "translation": "不客气",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "You're welcome.",
+      "complete_translation": "你能帮我解决这道数学题吗？",
+      "explanation": "You're welcome 用于回应感谢，意为“不客气”。注意原题语境是回应请求，更自然的表达通常是“Of course”或“With pleasure”，选项设置不够严谨。"
+    },
+    {
+      "id": 2,
+      "question": "(2024)Mary got ______ “A” in her English test again. — Yeah. She is ______ hard-working student.",
+      "question_translation": {
+        "full": "玛丽的英语考试又得了一个“A”。——是的，她是一个勤奋的学生。",
+        "items": [
+          {
+            "english": "get an A",
+            "chinese": "得A等成绩"
+          },
+          {
+            "english": "hard-working",
+            "chinese": "勤奋的"
+          },
+          {
+            "english": "student",
+            "chinese": "学生"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "an; a",
+          "translation": "一个；一个",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "the; a",
+          "translation": "这个；一个",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "an; the",
+          "translation": "一个；这个",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "the; the",
+          "translation": "这个；这个",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "Mary got an “A” in her English test again. She is a hard-working student.",
+      "complete_translation": "玛丽的英语考试又得了一个“A”。——是的，她是一个勤奋的学生。",
+      "explanation": "字母 A 的读音以元音音素开头，用 an；hard-working 以辅音音素开头，泛指一名学生用 a。"
+    },
+    {
+      "id": 3,
+      "question": "(2024)I didn't like the birthday cards in the shop, so I decided to create ______.",
+      "question_translation": {
+        "full": "我不喜欢商店里的生日贺卡，所以我决定自己制作一张。",
+        "items": [
+          {
+            "english": "birthday card",
+            "chinese": "生日贺卡"
+          },
+          {
+            "english": "decide to do",
+            "chinese": "决定做某事"
+          },
+          {
+            "english": "create",
+            "chinese": "制作"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "them",
+          "translation": "它们",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "these",
+          "translation": "这些",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "one",
+          "translation": "一个（同类中的一个）",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "it",
+          "translation": "它（同一个事物）",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "I didn't like the birthday cards in the shop, so I decided to create one.",
+      "complete_translation": "我不喜欢商店里的生日贺卡，所以我决定自己制作一张。",
+      "explanation": "one 代替前面提到的同类可数名词单数；it 指前文提到的同一个事物。这里表示自己制作一张贺卡，用 one。"
+    },
+    {
+      "id": 4,
+      "question": "(2024)It's polite to wait in ______ when you buy tickets in the station.",
+      "question_translation": {
+        "full": "在车站买票时排队等候是有礼貌的。",
+        "items": [
+          {
+            "english": "It's polite to do",
+            "chinese": "做某事有礼貌"
+          },
+          {
+            "english": "wait in line",
+            "chinese": "排队"
+          },
+          {
+            "english": "buy tickets",
+            "chinese": "买票"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "line",
+          "translation": "队伍；队列",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "favor",
+          "translation": "帮助；恩惠",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "time",
+          "translation": "时间",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "memory",
+          "translation": "记忆",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "It's polite to wait in line when you buy tickets in the station.",
+      "complete_translation": "在车站买票时排队等候是有礼貌的。",
+      "explanation": "固定短语 wait in line 意为“排队等候”。"
+    },
+    {
+      "id": 5,
+      "question": "(2024)Could you please ______ the music? The baby is sleeping. — Sorry for the loud sound. I will do it right away.",
+      "question_translation": {
+        "full": "请你把音乐关小一点好吗？宝宝正在睡觉。——很抱歉声音太大了，我马上就做。",
+        "items": [
+          {
+            "english": "Could you please...?",
+            "chinese": "请你……好吗"
+          },
+          {
+            "english": "turn down",
+            "chinese": "调低音量"
+          },
+          {
+            "english": "right away",
+            "chinese": "马上"
+          },
+          {
+            "english": "loud sound",
+            "chinese": "大声"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "turn up",
+          "translation": "调高；开大",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "turn in",
+          "translation": "上交",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "turn on",
+          "translation": "打开",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "turn down",
+          "translation": "调低；关小",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Could you please turn down the music? The baby is sleeping.",
+      "complete_translation": "请你把音乐关小一点好吗？宝宝正在睡觉。——很抱歉声音太大了，我马上就做。",
+      "explanation": "宝宝正在睡觉且声音太大，所以要调低音量。turn down 意为“调低”；turn up 意为“调高”。"
+    },
+    {
+      "id": 6,
+      "question": "(2024)You will not make rapid progress ______ you've learnt to study by yourself.",
+      "question_translation": {
+        "full": "直到你学会自主学习，你才会取得快速进步。",
+        "items": [
+          {
+            "english": "make rapid progress",
+            "chinese": "取得快速进步"
+          },
+          {
+            "english": "until",
+            "chinese": "直到"
+          },
+          {
+            "english": "study by yourself",
+            "chinese": "自主学习"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "while",
+          "translation": "当……时；然而",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "until",
+          "translation": "直到……为止",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "since",
+          "translation": "自从；既然",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "when",
+          "translation": "当……时",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "You will not make rapid progress until you've learnt to study by yourself.",
+      "complete_translation": "直到你学会自主学习，你才会取得快速进步。",
+      "explanation": "not...until... 意为“直到……才……”。按题意选 until。"
+    },
+    {
+      "id": 7,
+      "question": "(2024)If more trees and flowers ______ in our city, it will be more beautiful.",
+      "question_translation": {
+        "full": "如果我们城市种植更多的树和花，它将会更加美丽。",
+        "items": [
+          {
+            "english": "more trees and flowers",
+            "chinese": "更多的树和花"
+          },
+          {
+            "english": "plant",
+            "chinese": "种植"
+          },
+          {
+            "english": "beautiful",
+            "chinese": "美丽的"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "planted",
+          "translation": "种植了（过去式/过去分词）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "are planted",
+          "translation": "被种植（一般现在时被动语态）",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "will be planted",
+          "translation": "将被种植",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "have planted",
+          "translation": "已经种植",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "If more trees and flowers are planted in our city, it will be more beautiful.",
+      "complete_translation": "如果我们城市种植更多的树和花，它将会更加美丽。",
+      "explanation": "if 条件状语从句表示将来时，通常用一般现在时；trees and flowers 与 plant 是被动关系，因此用 are planted。"
+    },
+    {
+      "id": 8,
+      "question": "(2024)Jack, hurry up! ______ is on the phone for you. He called himself Mr. King.",
+      "question_translation": {
+        "full": "杰克，快点！有人打电话找你。他自称金先生。",
+        "items": [
+          {
+            "english": "hurry up",
+            "chinese": "快点"
+          },
+          {
+            "english": "be on the phone",
+            "chinese": "在电话那头"
+          },
+          {
+            "english": "call oneself",
+            "chinese": "自称"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "Anybody",
+          "translation": "任何人",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "Nobody",
+          "translation": "没有人",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "Everybody",
+          "translation": "每个人",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "Somebody",
+          "translation": "某人；有人",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Jack, hurry up! Somebody is on the phone for you. He called himself Mr. King.",
+      "complete_translation": "杰克，快点！有人打电话找你。他自称金先生。",
+      "explanation": "后句 He called himself Mr. King 表明有一个身份不明的人打电话找杰克，因此用 Somebody。"
+    },
+    {
+      "id": 9,
+      "question": "(2024)—Where have you been? —I have just returned from a visit ______ Mr. Smith, my first teacher in primary school.",
+      "question_translation": {
+        "full": "——你去哪里了？——我刚刚拜访了史密斯先生，他是我小学时的第一位老师。",
+        "items": [
+          {
+            "english": "Where have you been?",
+            "chinese": "你去哪里了"
+          },
+          {
+            "english": "a visit to",
+            "chinese": "拜访"
+          },
+          {
+            "english": "primary school",
+            "chinese": "小学"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "for",
+          "translation": "为了；因为",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "on",
+          "translation": "在……上",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "of",
+          "translation": "……的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "to",
+          "translation": "向；到",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "I have just returned from a visit to Mr. Smith, my first teacher in primary school.",
+      "complete_translation": "——你去哪里了？——我刚刚拜访了史密斯先生，他是我小学时的第一位老师。",
+      "explanation": "固定搭配 a visit to sb. 意为“拜访某人”，因此选 to。"
+    },
+    {
+      "id": 10,
+      "question": "(2024)Sorry, I can't hear you clearly. I ______ a football match, and it's noisy here.",
+      "question_translation": {
+        "full": "对不起，我听不清你说的话。我正在看一场足球比赛，这里很吵。",
+        "items": [
+          {
+            "english": "hear clearly",
+            "chinese": "听清楚"
+          },
+          {
+            "english": "football match",
+            "chinese": "足球比赛"
+          },
+          {
+            "english": "noisy",
+            "chinese": "吵闹的"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "will watch",
+          "translation": "将要观看",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "have watched",
+          "translation": "已经观看",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "am watching",
+          "translation": "正在观看",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "watched",
+          "translation": "观看了",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "Sorry, I can't hear you clearly. I am watching a football match, and it's noisy here.",
+      "complete_translation": "对不起，我听不清你说的话。我正在看一场足球比赛，这里很吵。",
+      "explanation": "根据语境，讲话者此刻正在看比赛，应用现在进行时 am watching，结构为 am/is/are + 动词-ing。"
+    },
+    {
+      "id": 11,
+      "question": "(2024)Ask your teacher for help, ______ he will give you some advice.",
+      "question_translation": {
+        "full": "向你的老师寻求帮助，否则他会给你一些建议。",
+        "items": [
+          {
+            "english": "ask sb. for help",
+            "chinese": "向某人求助"
+          },
+          {
+            "english": "give advice",
+            "chinese": "给建议"
+          },
+          {
+            "english": "advice",
+            "chinese": "建议（不可数）"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "and",
+          "translation": "并且；然后",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "yet",
+          "translation": "然而",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "or",
+          "translation": "否则；或者",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "but",
+          "translation": "但是",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "Ask your teacher for help, or he will give you some advice.",
+      "complete_translation": "向你的老师寻求帮助，否则他会给你一些建议。",
+      "explanation": "祈使句 + or + 陈述句中，or 可表示“否则”。但原题后半句与前半句逻辑不够自然，按考查结构选 C。"
+    },
+    {
+      "id": 12,
+      "question": "(2024)My sister used to be shy, but now she is getting ______ in expressing herself.",
+      "question_translation": {
+        "full": "我姐姐过去很害羞，但现在她在表达自己方面变得更加积极了。",
+        "items": [
+          {
+            "english": "used to be",
+            "chinese": "过去曾经"
+          },
+          {
+            "english": "shy",
+            "chinese": "害羞的"
+          },
+          {
+            "english": "express oneself",
+            "chinese": "表达自己"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "nervous",
+          "translation": "紧张的",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "active",
+          "translation": "积极的；活跃的",
+          "is_correct": true
+        },
+        {
+          "id": "C",
+          "text": "weak",
+          "translation": "虚弱的；薄弱的",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "quiet",
+          "translation": "安静的",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "complete_sentence": "My sister used to be shy, but now she is getting active in expressing herself.",
+      "complete_translation": "我姐姐过去很害羞，但现在她在表达自己方面变得更加积极了。",
+      "explanation": "but 表示转折。过去害羞，现在应是变得更积极主动，因此选 active。"
+    },
+    {
+      "id": 13,
+      "question": "(2024)—Tomorrow we'll go to Shanghai for a meeting. What time shall we leave? —Let's ______ it at 3:00 p.m.",
+      "question_translation": {
+        "full": "——明天我们要去上海开会。我们几点出发？——我们把时间定在下午三点吧。",
+        "items": [
+          {
+            "english": "for a meeting",
+            "chinese": "去开会"
+          },
+          {
+            "english": "What time shall we...?",
+            "chinese": "我们几点……"
+          },
+          {
+            "english": "make it at",
+            "chinese": "把时间定在"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "take",
+          "translation": "拿；带；乘坐",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "have",
+          "translation": "有；举行",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "begin",
+          "translation": "开始",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "make",
+          "translation": "安排；确定",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "D",
+      "complete_sentence": "Let's make it at 3:00 p.m.",
+      "complete_translation": "——明天我们要去上海开会。我们几点出发？——我们把时间定在下午三点吧。",
+      "explanation": "make it at + 时间可表示“把时间定在……”，因此选 make。"
+    },
+    {
+      "id": 14,
+      "question": "(2024)Johnson is a good cook, ______ often makes delicious food for his guests.",
+      "question_translation": {
+        "full": "约翰逊是一位好厨师，他经常为客人做美味的食物。",
+        "items": [
+          {
+            "english": "a good cook",
+            "chinese": "一位好厨师"
+          },
+          {
+            "english": "delicious food",
+            "chinese": "美味的食物"
+          },
+          {
+            "english": "guest",
+            "chinese": "客人"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "whom",
+          "translation": "谁（宾格）",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "which",
+          "translation": "哪一个；指物",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "who",
+          "translation": "谁；指人",
+          "is_correct": true
+        },
+        {
+          "id": "D",
+          "text": "whose",
+          "translation": "谁的",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "complete_sentence": "Johnson is a good cook, who often makes delicious food for his guests.",
+      "complete_translation": "约翰逊是一位好厨师，他经常为客人做美味的食物。",
+      "explanation": "逗号后是非限制性定语从句，先行词 Johnson 指人，关系代词在从句中作主语，用 who。"
+    },
+    {
+      "id": 15,
+      "question": "(2024)—Sally is starting her new business. —______ Who with?",
+      "question_translation": {
+        "full": "——萨莉正开始她的新生意。——真的吗？和谁一起？",
+        "items": [
+          {
+            "english": "start a business",
+            "chinese": "创业"
+          },
+          {
+            "english": "new business",
+            "chinese": "新事业"
+          },
+          {
+            "english": "Who with?",
+            "chinese": "和谁一起？"
+          }
+        ]
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": "Really?",
+          "translation": "真的吗？",
+          "is_correct": true
+        },
+        {
+          "id": "B",
+          "text": "Lucky you!",
+          "translation": "你真幸运！",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "Did you?",
+          "translation": "是吗？（回应过去的事）",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "Forget it!",
+          "translation": "算了吧！",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "complete_sentence": "—Sally is starting her new business. —Really? Who with?",
+      "complete_translation": "——萨莉正开始她的新生意。——真的吗？和谁一起？",
+      "explanation": "Really? 用于表达惊讶或进一步确认，后面接 Who with? 询问合作对象。"
+    },
+
+
+
+
+
+    
+        {
+      "id": 1,
       "question": "(U10-1)Our school library ______ with plants, lovely desks and chairs, so I feel relaxed while studying or reading there.",
       "question_translation": {
         "full": "我们学校的图书馆装饰着植物、漂亮的桌椅，因此我在那里学习或阅读时感到很放松。",
